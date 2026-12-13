@@ -22,7 +22,7 @@ try {
     );
   }
 
-  const sql = fs.readFileSync(migrationPath, "utf8").replace(/^\\uFEFF/, "");
+  const sql = fs.readFileSync(migrationPath, "utf8").replace(/^\uFEFF/, "");
   await client.query(sql);
 
   const result = await client.query(`
