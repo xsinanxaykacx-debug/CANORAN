@@ -16,9 +16,10 @@
     "inspect:export": "node scripts/inspect-export.js",
     "db:create": "node scripts/create-database.js",
     "db:schema": "node scripts/apply-schema.js",
+    "db:migrate": "node scripts/migrate-prematch-live.js",
     "db:fk": "node scripts/ensure-foreign-keys.js",
     "migrate:indexeddb": "node scripts/migrate-from-indexeddb.js",
-    "check": "node --check src/server.js && node --check src/core/saveTimelineEvent.js && node --check scripts/migrate-from-indexeddb.js"
+    "check": "node --check src/server.js && node --check src/core/saveTimelineEvent.js && node --check scripts/migrate-from-indexeddb.js && node --check scripts/migrate-prematch-live.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
