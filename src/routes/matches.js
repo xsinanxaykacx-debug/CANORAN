@@ -95,7 +95,7 @@ router.get("/", async (req, res, next) => {
       : (legacyLive ? "live" : "all");
     const q = typeof req.query.q === "string" ? req.query.q.trim().slice(0, 120) : "";
 
-    if (filter === "live") where.push("status = '1'");
+    if (filter === "live") where.push("status IN ('1', '2')");
     else if (filter === "prematch") where.push("status = '0'");
     else where.push("status IN ('0', '1')");
     if (q) {
@@ -148,11 +148,13 @@ router.get("/archive/horizontal", async (req, res, next) => {
                 p.phase, p.match_minute, p.score, p.state
            FROM match_archive_points p
           WHERE p.phase = 'live'
+            AND p.state->>'confirmedLive' = 'true'
        ),
        latest_matches AS (
          SELECT m.id AS match_id, m.updated_at AS last_updated_at
            FROM matches m
-          WHERE m.status = '1'
+          WHERE m.status IN ('1', '2')
+            AND m.live_started_at IS NOT NULL
           ORDER BY m.updated_at DESC NULLS LAST, m.id
           LIMIT $1
        )
