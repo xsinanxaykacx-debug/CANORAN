@@ -48,7 +48,7 @@ function mergeEventFeeds(type0Data, type1Data) {
     const current = matchMap.get(id);
     const useType1Markets = !current || marketCount(match) > marketCount(current.match);
     const selectedMatch = useType1Markets ? match : current.match;
-    const liveMatch = [1, 2].includes(Number(match.s)) ? match : current?.liveMatch ?? null;
+    const liveMatch = Number(match.s) === 1 ? match : current?.liveMatch ?? null;
 
     matchMap.set(id, {
       match: liveMatch
@@ -65,7 +65,7 @@ function mergeEventFeeds(type0Data, type1Data) {
     type0Count: type0Data.events.filter(m => Number(m.sid) === 1 && m.i != null).length,
     type1Count: type1Data.events.filter(m => Number(m.sid) === 1 && m.i != null).length,
     liveMatchIds: [...new Set(type1Data.events
-      .filter(m => Number(m.sid) === 1 && m.i != null && [1, 2].includes(Number(m.s)))
+      .filter(m => Number(m.sid) === 1 && m.i != null && Number(m.s) === 1)
       .map(m => String(m.i)))]
   };
 }
@@ -134,8 +134,8 @@ export async function runOddsRound() {
     if (liveMatchIds.length > 0) {
       const cleanup = await pool.query(
         `UPDATE matches
-         SET status = '0'
-         WHERE status IN ('1', '2')
+         SET status = '2'
+         WHERE status = '1'
            AND NOT (id = ANY($1::text[]))`,
         [liveMatchIds]
       );
