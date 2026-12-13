@@ -118,7 +118,7 @@ export async function runOddsRound() {
       try {
         await saveMatch(match);
         saved++;
-        archiveEntries.push({ id, markets });
+        archiveEntries.push({ id, markets, live: Boolean(entry.liveMatch) });
       } catch (error) {
         errors++;
         console.error("[ODDS] KayÄ±t hatasÄ±:", id, source.hn, "-", source.an, error.message);
