@@ -95,9 +95,15 @@ router.get("/", async (req, res, next) => {
       : (legacyLive ? "live" : "all");
     const q = typeof req.query.q === "string" ? req.query.q.trim().slice(0, 120) : "";
 
-    if (filter === "live") where.push("status = '1' AND starts_at <= NOW()");
-    else if (filter === "prematch") where.push("status = '0'");
-    else where.push("status IN ('0', '1', '2')");
+    if (filter === "live") {
+      where.push("status = '1' AND starts_at IS NOT NULL AND starts_at <= NOW() AND live_started_at IS NOT NULL");
+    } else if (filter === "prematch") {
+      // Başlamamış maç: sağlayıcı status=0 olmalı, başlama zamanı henüz gelmemiş
+      // ve maç için canlı başlangıç kaydı bulunmamalı.
+      where.push("status = '0' AND starts_at IS NOT NULL AND starts_at > NOW() AND live_started_at IS NULL");
+    } else {
+      where.push("status IN ('0', '1', '2')");
+    }
     if (q) {
       values.push("%" + q.replace(/[\\%_]/g, "\\$&") + "%");
       const p = "$" + values.length;
@@ -154,8 +160,16 @@ router.get("/archive/horizontal", async (req, res, next) => {
          SELECT m.id AS match_id, m.updated_at AS last_updated_at
            FROM matches m
           WHERE m.status = '1'
+            AND m.starts_at IS NOT NULL
             AND m.starts_at <= NOW()
             AND m.live_started_at IS NOT NULL
+            AND m.live_started_at <= NOW()
+            AND NOT EXISTS (
+              SELECT 1
+                FROM events ended
+               WHERE ended.match_id = m.id
+                 AND ended.event_type = 'match_ended'
+            )
             AND m.updated_at >= NOW() - INTERVAL '2 minutes'
           ORDER BY m.updated_at DESC NULLS LAST, m.id
           LIMIT $1
