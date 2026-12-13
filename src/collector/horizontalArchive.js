@@ -230,7 +230,7 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
 
   const [matchesResult, eventsResult, finishedResult] = await Promise.all([
     pool.query(
-      `SELECT id, status, minute, score, live_started_at
+      `SELECT id, status, minute, score, starts_at, live_started_at
          FROM matches
         WHERE id = ANY($1::text[])`,
       [ids]
@@ -289,7 +289,10 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
 
       if (!match) continue;
 
-      const statusIsLive = ["1", "2"].includes(String(match.status));
+      const statusIsLive = String(match.status) === "1";
+      const startsAtMs = match.starts_at ? new Date(match.starts_at).getTime() : NaN;
+      const capturedAtMs = new Date(capturedAt).getTime();
+      const scheduledTimeReached = Number.isFinite(startsAtMs) && startsAtMs <= capturedAtMs;
       const wasLive = Boolean(match.live_started_at);
 
       if (finishedMatchIds.has(id)) continue;
@@ -300,7 +303,7 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
       const oddsSignature = JSON.stringify(odds);
       const fullSignature = fullOddsSignature(entry.markets);
 
-      const live = entry.live === true && statusIsLive;
+      const live = entry.live === true && statusIsLive && scheduledTimeReached;
       const stats = teamStats(eventsById.get(id) || []);
 
       // Ham piyasa geÃƒÆ’Ã‚Â§miÃƒâ€¦Ã…Â¸i korunur: yalnÃƒâ€Ã‚Â±zca tam piyasa deÃƒâ€Ã…Â¸iÃƒâ€¦Ã…Â¸tiÃƒâ€Ã…Â¸inde yazÃƒâ€Ã‚Â±lÃƒâ€Ã‚Â±r.
