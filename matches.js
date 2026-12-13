@@ -134,72 +134,106 @@ router.get("/archive/horizontal", async (req, res, next) => {
   try {
     const limit = boundedInt(req.query.limit, 100, 1, 500);
     if (limit == null) return badQuery(res, "limit");
+
     const result = await pool.query(
-      `WITH latest_live_matches AS (
+      `WITH archive_points AS (
+         SELECT p.id::text AS point_id, p.match_id, p.captured_at,
+                'prematch'::text AS phase, NULL::integer AS match_minute,
+                NULL::text AS score,
+                jsonb_build_object('odds', p.odds) AS state
+           FROM prematch_odds p
+         UNION ALL
+         SELECT p.id::text AS point_id, p.match_id, p.captured_at,
+                p.phase, p.match_minute, p.score, p.state
+           FROM match_archive_points p
+          WHERE p.phase = 'live'
+         UNION ALL
+         SELECT 'opening-' || m.id AS point_id, m.id AS match_id,
+                COALESCE(m.prematch_opened_at, m.starts_at, m.created_at) AS captured_at,
+                'prematch'::text AS phase, NULL::integer AS match_minute,
+                NULL::text AS score,
+                jsonb_build_object('odds', m.opening_odds) AS state
+           FROM matches m
+          WHERE m.opening_odds IS NOT NULL
+            AND NOT EXISTS (SELECT 1 FROM prematch_odds p WHERE p.match_id = m.id)
+       ),
+       latest_matches AS (
          SELECT match_id, MAX(captured_at) AS last_captured_at
-         FROM match_archive_points
-         WHERE phase = 'live'
-         GROUP BY match_id
-         ORDER BY MAX(captured_at) DESC
-         LIMIT $1
+           FROM archive_points
+          GROUP BY match_id
+          ORDER BY MAX(captured_at) DESC
+          LIMIT $1
        )
        SELECT m.id,
-              COALESCE(m.starts_at,NULLIF(m.raw->>'startsAt','')::timestamptz) AS starts_at,
-              m.competition,m.home,m.away,m.status,
-              jsonb_agg(jsonb_build_object(
-                'capturedAt',p.captured_at,
-                'phase',p.phase,
-                'minute',p.match_minute,
-                'score',p.score,
-                'state',p.state
-              ) ORDER BY p.captured_at,p.id) AS timeline
-         FROM latest_live_matches lm
-         JOIN matches m ON m.id=lm.match_id
-         JOIN match_archive_points p
-           ON p.match_id=lm.match_id
-          AND p.phase='live'
-         GROUP BY m.id,lm.last_captured_at
-         ORDER BY lm.last_captured_at DESC`,
+              COALESCE(m.starts_at, NULLIF(m.raw->>'startsAt','')::timestamptz) AS starts_at,
+              m.competition, m.home, m.away, m.status,
+              m.score, m.score_ht, m.score_ft,
+              jsonb_agg(
+                jsonb_build_object(
+                  'pointId', p.point_id, 'capturedAt', p.captured_at,
+                  'phase', p.phase, 'minute', p.match_minute,
+                  'score', p.score, 'state', p.state
+                ) ORDER BY p.captured_at, p.phase, p.point_id
+              ) AS timeline
+         FROM latest_matches lm
+         JOIN matches m ON m.id = lm.match_id
+         JOIN archive_points p ON p.match_id = lm.match_id
+        GROUP BY m.id, lm.last_captured_at
+        ORDER BY lm.last_captured_at DESC`,
       [limit]
     );
+
     const competitionMap = await getCompetitionMap();
     res.json({
       ok: true,
       layout: "one-match-per-row; one-timeline-point-per-horizontal-column",
-      fixedColumns: ["date","startTime","league","home","away"],
-      timelineColumns: ["capturedAt","phase","minute","score","odds","stats"],
+      fixedColumns: ["date", "startTime", "league", "home", "away", "score"],
+      timelineColumns: ["capturedAt", "phase", "liveSequence", "score", "odds", "stats"],
       count: result.rowCount,
-      rows: result.rows.map(row => ({
-        id: row.id,
-        date: row.starts_at ? new Date(row.starts_at).toLocaleDateString("tr-TR") : null,
-        startTime: row.starts_at ? new Date(row.starts_at).toLocaleTimeString("tr-TR", {hour:"2-digit",minute:"2-digit"}) : null,
-        league: competitionMap.get(Number(row.competition)) || row.competition,
-        home: row.home,
-        away: row.away,
-        timeline: row.timeline.map(point => ({
-          header: point.phase === "live"
-            ? (point.minute == null ? "CANLI" : "DK " + point.minute) + " · " + new Date(point.capturedAt).toLocaleTimeString("tr-TR", {hour:"2-digit",minute:"2-digit"})
-            : new Date(point.capturedAt).toLocaleTimeString("tr-TR", {hour:"2-digit",minute:"2-digit"}),
-          capturedAt: point.capturedAt,
-          phase: point.phase,
-          minute: point.phase === "live" ? point.minute : null,
-          score: point.score,
-          odds: point.state?.odds || {},
-          stats: point.state?.stats || {},
-          value: [
-            "MS " + (point.state?.odds?.ms || []).join("-"),
-            "IY " + (point.state?.odds?.iy || []).join("-"),
-            "AU25 " + (point.state?.odds?.au25 || []).join("-"),
-            "KG " + (point.state?.odds?.kg || []).join("-"),
-            "SKOR " + (point.score || "-"),
-            "KORNER " + (point.state?.stats?.available?.corners ? (point.state?.stats?.home?.corners ?? 0) + "-" + (point.state?.stats?.away?.corners ?? 0) : "—"),
-            "KART " + (point.state?.stats?.available?.cards ? (point.state?.stats?.home?.yellowCards ?? 0) + "/" + (point.state?.stats?.home?.redCards ?? 0) + "-" + (point.state?.stats?.away?.yellowCards ?? 0) + "/" + (point.state?.stats?.away?.redCards ?? 0) : "—"),
-            "ASIST " + (point.state?.stats?.available?.assists ? (point.state?.stats?.home?.assists ?? 0) + "-" + (point.state?.stats?.away?.assists ?? 0) : "—"),
-            "FAUL " + (point.state?.stats?.available?.fouls ? (point.state?.stats?.home?.fouls ?? 0) + "-" + (point.state?.stats?.away?.fouls ?? 0) : "—"),
-            "KURTARIS " + (point.state?.stats?.available?.saves ? (point.state?.stats?.home?.saves ?? 0) + "-" + (point.state?.stats?.away?.saves ?? 0) : "—")
-          ].join(" | ")
-        }))
-      }))
+      rows: result.rows.map(row => {
+        let liveSequence = 0;
+        const timeline = row.timeline.map(point => {
+          const live = point.phase === "live";
+          if (live) liveSequence += 1;
+          const capturedAt = point.capturedAt;
+          const columnKey = live
+            ? "LIVE|" + liveSequence
+            : "PRE|" + new Date(capturedAt).getTime() + "|" + point.pointId;
+          return {
+            id: point.pointId, columnKey,
+            header: live ? "DK" + liveSequence : new Date(capturedAt).toLocaleTimeString("tr-TR", {
+              hour: "2-digit", minute: "2-digit", second: "2-digit"
+            }),
+            capturedAt, phase: point.phase,
+            liveSequence: live ? liveSequence : null,
+            minute: live ? point.minute : null,
+            score: point.score,
+            odds: point.state?.odds || {},
+            stats: point.state?.stats || {},
+            value: [
+              "MS " + (point.state?.odds?.ms || []).join("-"),
+              "İY " + (point.state?.odds?.iy || []).join("-"),
+              "AÜ2.5 " + (point.state?.odds?.au25 || []).join("-"),
+              "KG " + (point.state?.odds?.kg || []).join("-"),
+              "SKOR " + (point.score || "-"),
+              "KORNER " + (point.state?.stats?.available?.corners ? (point.state?.stats?.home?.corners ?? 0) + "-" + (point.state?.stats?.away?.corners ?? 0) : "—"),
+              "KART " + (point.state?.stats?.available?.cards ? (point.state?.stats?.home?.yellowCards ?? 0) + "/" + (point.state?.stats?.home?.redCards ?? 0) + "-" + (point.state?.stats?.away?.yellowCards ?? 0) + "/" + (point.state?.stats?.away?.redCards ?? 0) : "—"),
+              "ASİST " + (point.state?.stats?.available?.assists ? (point.state?.stats?.home?.assists ?? 0) + "-" + (point.state?.stats?.away?.assists ?? 0) : "—"),
+              "FAUL " + (point.state?.stats?.available?.fouls ? (point.state?.stats?.home?.fouls ?? 0) + "-" + (point.state?.stats?.away?.fouls ?? 0) : "—"),
+              "KURTARIŞ " + (point.state?.stats?.available?.saves ? (point.state?.stats?.home?.saves ?? 0) + "-" + (point.state?.stats?.away?.saves ?? 0) : "—")
+            ].join(" | ")
+          };
+        });
+        return {
+          id: row.id,
+          date: row.starts_at ? new Date(row.starts_at).toLocaleDateString("tr-TR") : null,
+          startTime: row.starts_at ? new Date(row.starts_at).toLocaleTimeString("tr-TR", {hour:"2-digit",minute:"2-digit"}) : null,
+          league: competitionMap.get(Number(row.competition)) || row.competition,
+          home: row.home, away: row.away,
+          score: row.score_ft || row.score || row.score_ht || null,
+          timeline
+        };
+      })
     });
   } catch (error) { next(error); }
 });
