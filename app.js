@@ -5,15 +5,28 @@ function draw(){let h=$("#matchList");if(!S.matches.length){h.innerHTML='<div cl
 async function matches() {
   if (S.filter === "archive") return;
 
-  const params = new URLSearchParams({ limit: "100" });
+  // API tarafındaki üst limit 200. Tüm kayıtları sayfalayarak al.
+  const pageSize = 200;
+  const params = new URLSearchParams({ limit: String(pageSize) });
 
-  // Canlı filtresi yalnızca Canlı sekmesinde gönderilir.
-  // Tüm Maçlar sekmesinde status filtresi uygulanmaz.
   if (S.filter === "live") params.set("live", "1");
   if (S.q) params.set("q", S.q);
 
-  const data = await api("/api/matches?" + params.toString());
-  const rows = Array.isArray(data.matches) ? data.matches : [];
+  let offset = 0;
+  let total = 0;
+  const rows = [];
+
+  do {
+    params.set("offset", String(offset));
+    const data = await api("/api/matches?" + params.toString());
+    const page = Array.isArray(data.matches) ? data.matches : [];
+
+    if (offset === 0) total = Number(data.total) || page.length;
+    if (!page.length) break;
+
+    rows.push(...page);
+    offset += page.length;
+  } while (rows.length < total);
 
   S.matches = S.filter === "live"
     ? rows.filter(match => ["1", "2"].includes(String(match.status)))
@@ -21,7 +34,7 @@ async function matches() {
 
   draw();
   $("#listMeta").textContent =
-    data.total + " kayıt · " + S.matches.length + " gösteriliyor";
+    total + " kayıt · " + S.matches.length + " gösteriliyor";
   $("#listTitle").textContent =
     S.filter === "live" ? "Canlı karşılaşmalar" : "Tüm karşılaşmalar";
   $("#updatedAt").textContent =
