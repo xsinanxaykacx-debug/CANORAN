@@ -1,4 +1,4 @@
-﻿﻿import { Router } from "express";
+﻿import { Router } from "express";
 import { pool } from "../db/pool.js";
 import { getCompetitionMap } from "../providers/iddaaCompetitions.js";
 
@@ -87,11 +87,17 @@ router.get("/", async (req, res, next) => {
 
     const where = [];
     const values = [];
-    const live = String(req.query.live ?? "") === "1" ||
+    const requestedFilter = String(req.query.filter ?? "").toLowerCase();
+    const legacyLive = String(req.query.live ?? "") === "1" ||
       String(req.query.live ?? "").toLowerCase() === "true";
+    const filter = ["all", "live", "prematch"].includes(requestedFilter)
+      ? requestedFilter
+      : (legacyLive ? "live" : "all");
     const q = typeof req.query.q === "string" ? req.query.q.trim().slice(0, 120) : "";
 
-    if (live) where.push("status = '1'");
+    if (filter === "live") where.push("status = '1'");
+    else if (filter === "prematch") where.push("status = '0'");
+    else where.push("status IN ('0', '1')");
     if (q) {
       values.push("%" + q.replace(/[\\%_]/g, "\\$&") + "%");
       const p = "$" + values.length;
@@ -120,7 +126,8 @@ router.get("/", async (req, res, next) => {
       count: result.rowCount,
       limit,
       offset,
-      live,
+      live: filter === "live",
+      filter,
       query: q || null,
       matches
     });
@@ -158,28 +165,31 @@ router.get("/archive/horizontal", async (req, res, next) => {
             AND NOT EXISTS (SELECT 1 FROM prematch_odds p WHERE p.match_id = m.id)
        ),
        latest_matches AS (
-         SELECT match_id, MAX(captured_at) AS last_captured_at
-           FROM archive_points
-          GROUP BY match_id
-          ORDER BY MAX(captured_at) DESC
+         SELECT m.id AS match_id, m.updated_at AS last_updated_at
+           FROM matches m
+          WHERE m.status = '1'
+          ORDER BY m.updated_at DESC NULLS LAST, m.id
           LIMIT $1
        )
        SELECT m.id,
               COALESCE(m.starts_at, NULLIF(m.raw->>'startsAt','')::timestamptz) AS starts_at,
               m.competition, m.home, m.away, m.status,
               m.score, m.score_ht, m.score_ft,
-              jsonb_agg(
-                jsonb_build_object(
-                  'pointId', p.point_id, 'capturedAt', p.captured_at,
-                  'phase', p.phase, 'minute', p.match_minute,
-                  'score', p.score, 'state', p.state
-                ) ORDER BY p.captured_at, p.phase, p.point_id
+              COALESCE(
+                jsonb_agg(
+                  jsonb_build_object(
+                    'pointId', p.point_id, 'capturedAt', p.captured_at,
+                    'phase', p.phase, 'minute', p.match_minute,
+                    'score', p.score, 'state', p.state
+                  ) ORDER BY p.captured_at, p.phase, p.point_id
+                ) FILTER (WHERE p.point_id IS NOT NULL),
+                '[]'::jsonb
               ) AS timeline
          FROM latest_matches lm
          JOIN matches m ON m.id = lm.match_id
-         JOIN archive_points p ON p.match_id = lm.match_id
-        GROUP BY m.id, lm.last_captured_at
-        ORDER BY lm.last_captured_at DESC`,
+         LEFT JOIN archive_points p ON p.match_id = lm.match_id
+        GROUP BY m.id, lm.last_updated_at
+        ORDER BY lm.last_updated_at DESC NULLS LAST, m.id`,
       [limit]
     );
 
