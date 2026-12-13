@@ -192,13 +192,20 @@ router.get("/archive/horizontal", async (req, res, next) => {
       count: result.rowCount,
       rows: result.rows.map(row => {
         let liveSequence = 0;
+        const prematchOccurrences = new Map();
         const timeline = row.timeline.map(point => {
           const live = point.phase === "live";
           if (live) liveSequence += 1;
           const capturedAt = point.capturedAt;
-          const columnKey = live
-            ? "LIVE|" + liveSequence
-            : "PRE|" + new Date(capturedAt).getTime() + "|" + point.pointId;
+          const timestamp = new Date(capturedAt).getTime();
+          let columnKey;
+          if (live) {
+            columnKey = "LIVE|" + liveSequence;
+          } else {
+            const occurrence = (prematchOccurrences.get(timestamp) || 0) + 1;
+            prematchOccurrences.set(timestamp, occurrence);
+            columnKey = "PRE|" + timestamp + "|" + occurrence;
+          }
           return {
             id: point.pointId, columnKey,
             header: live ? "DK" + liveSequence : new Date(capturedAt).toLocaleTimeString("tr-TR", {
