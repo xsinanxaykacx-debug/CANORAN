@@ -33,6 +33,7 @@ const dateTimeFormatter = new Intl.DateTimeFormat("en-GB", {
   day: "2-digit",
   hour: "2-digit",
   minute: "2-digit",
+  second: "2-digit",
   hourCycle: "h23"
 });
 
@@ -46,8 +47,8 @@ function localParts(value) {
 
   return {
     date: `${p.year}-${p.month}-${p.day}`,
-    minute: `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`,
-    label: `${p.hour}:${p.minute}`,
+    minute: `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}:${p.second}`,
+    label: `${p.hour}:${p.minute}:${p.second}`,
     timestamp: d.getTime()
   };
 }
@@ -169,13 +170,10 @@ function getBucket(row) {
   const state = row.state || {};
 
   if (row.phase === "live") {
-    const minute = parseMinute(row.match_minute ?? state.minute);
-    if (minute === null) return null;
-
     return {
-      bucket: `LIVE|${minute}`,
-      sortTime: Number.MAX_SAFE_INTEGER / 2 + minute,
-      label: `DK${minute}`,
+      bucket: "LIVE",
+      sortTime: Number.MAX_SAFE_INTEGER / 2,
+      label: "",
       live: true
     };
   }
@@ -184,7 +182,7 @@ function getBucket(row) {
   if (!parts) return null;
 
   return {
-    bucket: `PRE|${parts.minute}`,
+    bucket: `PRE|${parts.timestamp}`,
     sortTime: parts.timestamp,
     label: parts.label,
     live: false,
@@ -203,10 +201,23 @@ async function discoverGroups() {
   let scanned = 0;
 
   const sql = `
-    SELECT p.match_id, p.captured_at, p.phase,
-           p.match_minute, p.state
-    FROM match_archive_points p
-    ORDER BY p.match_id, p.captured_at, p.id
+    SELECT x.match_id, x.captured_at, x.phase,
+           x.match_minute, x.state, x.point_id
+    FROM (
+      SELECT p.match_id, p.captured_at, 'prematch'::text AS phase,
+             NULL::integer AS match_minute,
+             jsonb_build_object('odds', p.odds) AS state,
+             p.id AS point_id
+      FROM prematch_odds p
+
+      UNION ALL
+
+      SELECT p.match_id, p.captured_at, p.phase,
+             p.match_minute, p.state, p.id AS point_id
+      FROM match_archive_points p
+      WHERE p.phase = 'live'
+    ) x
+    ORDER BY x.match_id, x.captured_at, x.point_id
   `;
 
   for await (const row of streamRows(sql)) {
@@ -226,7 +237,7 @@ async function discoverGroups() {
     const sequence = (currentSequences.get(info.bucket) || 0) + 1;
     currentSequences.set(info.bucket, sequence);
 
-    const key = `${info.bucket}|${sequence}`;
+    const key = info.live ? `LIVE|${sequence}` : info.bucket;
 
     if (!groups.has(key)) {
       groups.set(key, {
@@ -234,7 +245,7 @@ async function discoverGroups() {
         bucket: info.bucket,
         sequence,
         sortTime: info.sortTime,
-        label: info.label,
+        label: info.live ? `DK${sequence}` : info.label,
         live: info.live,
         date: info.date || null
       });
@@ -309,7 +320,7 @@ async function exportHorizontal(workbook, counts, orderedGroups) {
 
     for (let j = 0; j < MARKET_HEADERS.length; j++) {
       header1[start + j] =
-        g.label + (g.sequence > 1 ? ` #${g.sequence}` : "");
+        g.label + (!g.live && g.sequence > 1 ? ` #${g.sequence}` : "");
       header2[start + j] = MARKET_HEADERS[j];
     }
   });
@@ -344,15 +355,28 @@ async function exportHorizontal(workbook, counts, orderedGroups) {
       m.score AS live_score,
       m.score_ht,
       m.score_ft,
-      p.id AS point_id,
-      p.captured_at,
-      p.phase,
-      p.match_minute,
-      p.score,
-      p.state
-    FROM match_archive_points p
-    LEFT JOIN matches m ON m.id = p.match_id
-    ORDER BY p.match_id, p.captured_at, p.id
+      x.point_id,
+      x.captured_at,
+      x.phase,
+      x.match_minute,
+      x.score,
+      x.state
+    FROM (
+      SELECT p.id AS point_id, p.match_id, p.captured_at,
+             'prematch'::text AS phase, NULL::integer AS match_minute,
+             NULL::text AS score,
+             jsonb_build_object('odds', p.odds) AS state
+      FROM prematch_odds p
+
+      UNION ALL
+
+      SELECT p.id AS point_id, p.match_id, p.captured_at,
+             p.phase, p.match_minute, p.score, p.state
+      FROM match_archive_points p
+      WHERE p.phase = 'live'
+    ) x
+    LEFT JOIN matches m ON m.id = x.match_id
+    ORDER BY x.match_id, x.captured_at, x.point_id
   `;
 
   let currentId = null;
@@ -424,7 +448,7 @@ async function exportHorizontal(workbook, counts, orderedGroups) {
     const sequence = (sequenceMap.get(info.bucket) || 0) + 1;
     sequenceMap.set(info.bucket, sequence);
 
-    const key = `${info.bucket}|${sequence}`;
+    const key = info.live ? `LIVE|${sequence}` : info.bucket;
     const index = groupIndex.get(key);
 
     if (index === undefined) continue;
@@ -532,6 +556,7 @@ async function main() {
 
     for (const table of [
       "matches",
+      "prematch_odds",
       "odds_snapshots",
       "events",
       "event_versions",
