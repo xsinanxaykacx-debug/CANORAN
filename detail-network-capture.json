@@ -1,0 +1,4794 @@
+{
+  "clickedRow": "D.A\nRosario Central\nRiver Plate\n0\n0\n3.92\n2.02\n1.91\n2.80\n3.02\n1.67\n3.92\n2.02\n1.91\n1.5\n1.32\n1.93\n3.00\n1.06\n61",
+  "finalUrl": "https://www.iddaa.com/program/canli/futbol",
+  "records": [
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/program/canli/futbol",
+      "method": "GET",
+      "resourceType": "document",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletine-live-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-custom-event.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/media/5d8150c9c1980af3-s.p.woff2",
+      "method": "GET",
+      "resourceType": "font",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/ee17e216c54c7abd.css",
+      "method": "GET",
+      "resourceType": "stylesheet",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/89e220fef5ddf627.css",
+      "method": "GET",
+      "resourceType": "stylesheet",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/42494296266e0a58.css",
+      "method": "GET",
+      "resourceType": "stylesheet",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/00762c2688b510e7.css",
+      "method": "GET",
+      "resourceType": "stylesheet",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/webpack-07e54422db2e6afb.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/framework-a1eb765bcbfe2ed5.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/main-76d27aae5e839ebc.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/_app-18e9435d66507a29.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/ad7f724d-e295b8d1edb8f076.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/1664-d7f8c5d2ef67efec.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/9361-94fd087c8e3d4e4f.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/3206-cb7aab289c950033.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/3227-9a65da018c302da6.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/6862-5fb4e2e86f1e66b5.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/5011-6471867a5de268a8.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/9577-8da31484b32ac5a9.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/7410-a69662b46ca48cde.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/4379-0527ad83c8721a1a.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8073-6ecb897bbc0b81c1.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/6394-5778b59c74fe3490.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/451-00f98b7e23bdfcbc.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/647-3f9a857a083b942f.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/193-ef2c481740e655f5.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8644-3d0e14f4d819a3a5.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/2251-a2a47a26d78945a8.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/1746-f559c7a902e6018e.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/3287-f8a51d71e9b2758e.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/6730-a82a0fb46abe50f6.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/7879-506796849796c753.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8123-95eb13a20c27484b.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/6256-29b56a1468f7b536.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/7999-c291a2a5eb8f30cf.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/canli/%5BsportName%5D-307e46dc03e73a55.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/RPipRA-IugNl_0dcfWhtW/_buildManifest.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/RPipRA-IugNl_0dcfWhtW/_ssgManifest.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/logo-secondary.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://pcdn.dengage.com/p/push/590/941b395f-491d-9140-ee6e-1b350474f67d/dengage_sdk.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-K9SJP6W",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletine-live-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-custom-event.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&subset=latin,latin-ext",
+      "method": "GET",
+      "resourceType": "stylesheet",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/logo-secondary.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/program/canli/futbol",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 60967
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/media/5d8150c9c1980af3-s.p.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 84800
+    },
+    {
+      "kind": "response",
+      "url": "https://pcdn.dengage.com/p/push/590/941b395f-491d-9140-ee6e-1b350474f67d/dengage_sdk.js",
+      "status": 200,
+      "contentType": "binary/octet-stream",
+      "bytes": 98106
+    },
+    {
+      "kind": "request",
+      "url": "https://logpose-sentry.iddaa.com/api/2/envelope/?sentry_version=7&sentry_key=0d403ba7ca20c4465122a86665ac87f5&sentry_client=sentry.javascript.nextjs%2F8.55.2",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"sent_at\":\"2026-12-12T22:49:38.941Z\",\"sdk\":{\"name\":\"sentry.javascript.nextjs\",\"version\":\"8.55.2\"}}\n{\"type\":\"session\"}\n{\"sid\":\"8d2848d391374170a04cd97132444af3\",\"init\":true,\"started\":\"2026-12-12T22:49:38.941Z\",\"timestamp\":\"2026-12-12T22:49:38.941Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"v3.5.15-48147\",\"environment\":\"production\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"}}"
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/search-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/new-slip/slip-iddaa-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/message-active.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/media/586e57b3d60ee73a-s.woff2",
+      "method": "GET",
+      "resourceType": "font",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/icons/help-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/apple-white-logo.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/android-colorful-logo.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/logo-white-v2.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/facebook-outline.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/twitter-outline.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/instagram-outline.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/youtube-outline.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/phone-footer.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/arrow-up.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fgoogle-preferred-source-badge-tr.png&w=256&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Ffooter%2Fetbis.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/iso-27001-certificate.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/security-control-certificate.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/responsible-gaming-v2.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/this-site-is-safe.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/ssl-secure-global-sign-by-gmo.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/footer/spor-toto-colorful-logo.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/search-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/new-slip/slip-iddaa-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/message-active.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/icons/help-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/apple-white-logo.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/android-colorful-logo.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/logo-white-v2.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/facebook-outline.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/twitter-outline.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/instagram-outline.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/youtube-outline.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/phone-footer.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/arrow-up.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fgoogle-preferred-source-badge-tr.png&w=256&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 3864
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Ffooter%2Fetbis.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 872
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/iso-27001-certificate.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/security-control-certificate.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/responsible-gaming-v2.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/this-site-is-safe.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/ssl-secure-global-sign-by-gmo.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/footer/spor-toto-colorful-logo.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/media/586e57b3d60ee73a-s.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 48260
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/89e220fef5ddf627.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 41931
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/42494296266e0a58.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 58799
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/00762c2688b510e7.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 24574
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/ee17e216c54c7abd.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 321332
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/webpack-07e54422db2e6afb.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 6472
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/framework-a1eb765bcbfe2ed5.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 140382
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/main-76d27aae5e839ebc.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 110875
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/1664-d7f8c5d2ef67efec.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 6926
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/3206-cb7aab289c950033.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 8231
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/9361-94fd087c8e3d4e4f.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 22265
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/3227-9a65da018c302da6.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 7231
+    },
+    {
+      "kind": "response",
+      "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&subset=latin,latin-ext",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 26840
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/6862-5fb4e2e86f1e66b5.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 16204
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/ad7f724d-e295b8d1edb8f076.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 198006
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/5011-6471867a5de268a8.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 29017
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/9577-8da31484b32ac5a9.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 28907
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/7410-a69662b46ca48cde.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 15701
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/4379-0527ad83c8721a1a.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 10617
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/6394-5778b59c74fe3490.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 9639
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8073-6ecb897bbc0b81c1.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 47222
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/193-ef2c481740e655f5.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 22110
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8644-3d0e14f4d819a3a5.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 9724
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/451-00f98b7e23bdfcbc.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 18029
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/2251-a2a47a26d78945a8.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 46700
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/3287-f8a51d71e9b2758e.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 10286
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/1746-f559c7a902e6018e.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 15051
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/647-3f9a857a083b942f.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 120402
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/7879-506796849796c753.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 9079
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8123-95eb13a20c27484b.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 11219
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/6730-a82a0fb46abe50f6.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 121771
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/6256-29b56a1468f7b536.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 10834
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/7999-c291a2a5eb8f30cf.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 86731
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/_app-18e9435d66507a29.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 1052933
+    },
+    {
+      "kind": "request",
+      "url": "https://bundles.efilli.com/iddaa.com.prod.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.clarity.ms/tag/gjtihtj2e9?ref=npm",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/get_market_config",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/info",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/competitions",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=1&version=0",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/info",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/outcome-play-percentages?sportType=1",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/played-event-percentage?sportType=1",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://contentv2.iddaa.com/appconfig?platform=WEB",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-K9SJP6W",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 567039
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/RPipRA-IugNl_0dcfWhtW/_ssgManifest.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 317
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/RPipRA-IugNl_0dcfWhtW/_buildManifest.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 16196
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/canli/%5BsportName%5D-307e46dc03e73a55.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 775254
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-next-live-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-next-live-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ffutbol.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fbasketbol.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fe-futbol.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fvoleybol.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ftenis.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Famerikan-futbolu.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fbuz-hokeyi.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fhentbol.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fmma.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fmasa-tenisi.png&w=32&q=75",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ffutbol.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 834
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fbasketbol.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 716
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fe-futbol.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 1078
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fvoleybol.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 968
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ftenis.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 728
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Famerikan-futbolu.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 878
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fbuz-hokeyi.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 726
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fhentbol.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 900
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fmma.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 790
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Fmasa-tenisi.png&w=32&q=75",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 872
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/4533-246e4d8041f2f741.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/5022-3ef49d2241c7b443.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/3831-6b98d72a2270aa89.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/2813-2e219fb647af9178.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/9263-26ae995d8991b199.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/index-c57cddd4db2a891f.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/1323-cc45b88f7cf23974.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8182-f801d38dded4b042.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/7755-05006a17bff075c7.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/4882-a7e1961ca5b42e8e.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/uye-ol-26fc6320625d5335.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8922-b75f321608ea9b9d.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/6313-3003030742b60800.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-skor/%5BsportName%5D-d8258e8e5036979a.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yazar-yorumlari-8c044d5bb9705944.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/populer-bahisler/%5BsportName%5D-e364566a10b80ed0.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/hazir-kuponlar-6d68df833c65bdd3.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-izle/%5B%5B...sportName%5D%5D-5a9c4fec093caeb0.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8919-96d05a7aa3c43f17.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/lig-analiz-7424ddc7af1548ae.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/spor-toto-047fa882c5c98042.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/2463-985aa8e2b1a0b698.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/kupon-takip-71ee17378b72f685.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8063-63fb3b41b2f3eab1.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/5130-746986f17267d032.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yardim-dea4c758d9cd128a.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-menu-arrow.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/info",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 886,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [
+        {
+          "path": "$.data",
+          "length": 12,
+          "firstKeys": [
+            "i",
+            "lc",
+            "uc",
+            "ec",
+            "oc",
+            "hr",
+            "hk",
+            "hd"
+          ],
+          "sample": "{\"i\":1,\"lc\":3,\"uc\":212,\"ec\":455,\"oc\":53,\"hr\":true,\"hk\":true,\"hd\":false}"
+        }
+      ]
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/info",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 886,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [
+        {
+          "path": "$.data",
+          "length": 12,
+          "firstKeys": [
+            "i",
+            "lc",
+            "uc",
+            "ec",
+            "oc",
+            "hr",
+            "hk",
+            "hd"
+          ],
+          "sample": "{\"i\":1,\"lc\":3,\"uc\":212,\"ec\":455,\"oc\":53,\"hr\":true,\"hk\":true,\"hd\":false}"
+        }
+      ]
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/competitions",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 49455,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [
+        {
+          "path": "$.data",
+          "length": 346,
+          "firstKeys": [
+            "i",
+            "cid",
+            "p",
+            "ic",
+            "sn",
+            "si",
+            "n",
+            "cref"
+          ],
+          "sample": "{\"i\":33664,\"cid\":\"ES\",\"p\":88,\"ic\":\"https://i.iddaa.com/i/iddaa/90/es.png\",\"sn\":\"3. Federas\",\"si\":\"1\",\"n\":\"İspanya Amatör Tercera Federacion, Group 6\",\"cref\":5099}"
+        }
+      ]
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-menu-arrow.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/outcome-play-percentages?sportType=1",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 173497,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [],
+      "textStart": "{\"isSuccess\":true,\"data\":{\"3368477\":{\"91501637\":{\"4\":3.0},\"91501639\":{\"1\":1.0},\"91501641\":{\"4\":3.0},\"91501643\":{\"2\":1.0},\"91501644\":{\"2\":1.0},\"91501645\":{\"2\":2.0},\"91501646\":{\"2\":1.0},\"91501647\":{\"2\":20.0},\"91501651\":{\"1\":1.0,\"3\":1.0,\"4\":1.0,\"7\":25.0,\"8\":1.0},\"91501652\":{\"1\":1.0,\"3\":1.0},\"91501654\":{\"1\":1.0},\"91501655\":{\"3\":1.0,\"5\":1.0,\"6\":1.0,\"8\":1.0,\"9\":1.0,\"11\":1.0,\"16\":1.0,\"29\":1.0},\"91501656\":{\"1\":1.0},\"91501660\":{\"11\":1.0,\"33\":1.0},\"91501661\":{\"3\":1.0,\"6\":1.0,\"9\":1.0,\"10\":1.0},\"91501662\":{\"1\":1.0},\"91501663\":{\"1\":1.0},\"91501664\":{\"1\":4.0},\"91501666\":{\"1\":1.0},\"91501668\":{\"1\":1.0},\"91501669\":{\"2\":1.0},\"91501671\":{\"4\":1.0},\"91501672\":{\"4\":4.0},\"91501673\":{\"1\":16.0,\"2\":1.0},\"91501674\":{\"1"
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/get_market_config",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 231787,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [
+        {
+          "path": "$.data.mg.1.sg",
+          "length": 9,
+          "firstKeys": [],
+          "sample": "1"
+        },
+        {
+          "path": "$.data.mg.2.sg",
+          "length": 8,
+          "firstKeys": [],
+          "sample": "10"
+        },
+        {
+          "path": "$.data.msg.68.h[1]",
+          "length": 9,
+          "firstKeys": [],
+          "sample": "\"1/1\""
+        },
+        {
+          "path": "$.data.msg.72.h[1]",
+          "length": 9,
+          "firstKeys": [],
+          "sample": "\"1/1\""
+        },
+        {
+          "path": "$.data.dmsg.2.m",
+          "length": 23,
+          "firstKeys": [],
+          "sample": "\"1_1\""
+        },
+        {
+          "path": "$.data.dmsg.4.m",
+          "length": 9,
+          "firstKeys": [],
+          "sample": "\"2_937\""
+        },
+        {
+          "path": "$.data.dmsg.5.m",
+          "length": 9,
+          "firstKeys": [],
+          "sample": "\"2_101\""
+        },
+        {
+          "path": "$.data.dmsg.7.m",
+          "length": 14,
+          "firstKeys": [],
+          "sample": "\"2_89\""
+        },
+        {
+          "path": "$.data.dmsg.10.m",
+          "length": 27,
+          "firstKeys": [],
+          "sample": "\"2_49\""
+        },
+        {
+          "path": "$.data.dmsg.11.m",
+          "length": 8,
+          "firstKeys": [],
+          "sample": "\"2_865\""
+        },
+        {
+          "path": "$.data.dmsg.22.m",
+          "length": 22,
+          "firstKeys": [],
+          "sample": "\"1_9\""
+        },
+        {
+          "path": "$.data.dmsg.23.m",
+          "length": 10,
+          "firstKeys": [],
+          "sample": "\"2_168\""
+        },
+        {
+          "path": "$.data.dmsg.24.m",
+          "length": 22,
+          "firstKeys": [],
+          "sample": "\"2_166\""
+        },
+        {
+          "path": "$.data.dmsg.25.m",
+          "length": 8,
+          "firstKeys": [],
+          "sample": "\"1_10\""
+        },
+        {
+          "path": "$.data.dmsg.27.m",
+          "length": 9,
+          "firstKeys": [],
+          "sample": "\"2_711\""
+        },
+        {
+          "path": "$.data.dmsg.28.m",
+          "length": 14,
+          "firstKeys": [],
+          "sample": "\"1_21\""
+        },
+        {
+          "path": "$.data.dmsg.29.m",
+          "length": 8,
+          "firstKeys": [],
+          "sample": "\"2_126\""
+        },
+        {
+          "path": "$.data.dmsg.30.m",
+          "length": 8,
+          "firstKeys": [],
+          "sample": "\"2_164\""
+        },
+        {
+          "path": "$.data.dmsg.31.m",
+          "length": 11,
+          "firstKeys": [],
+          "sample": "\"2_157\""
+        },
+        {
+          "path": "$.data.dmsg.32.m",
+          "length": 18,
+          "firstKeys": [],
+          "sample": "\"2_12\""
+        },
+        {
+          "path": "$.data.dmsg.38.m",
+          "length": 8,
+          "firstKeys": [],
+          "sample": "\"2_884\""
+        },
+        {
+          "path": "$.data.dmsg.40.m",
+          "length": 12,
+          "firstKeys": [],
+          "sample": "\"2_107\""
+        },
+        {
+          "path": "$.data.dmsg.41.m",
+          "length": 10,
+          "firstKeys": [],
+          "sample": "\"1_16\""
+        },
+        {
+          "path": "$.data.dmsg.43.m",
+          "length": 10,
+          "firstKeys": [],
+          "sample": "\"2_191\""
+        },
+        {
+          "path": "$.data.dmsg.49.m",
+          "length": 23,
+          "firstKeys": [],
+          "sample": "\"2_831\""
+        },
+        {
+          "path": "$.data.dmsg.50.m",
+          "length": 13,
+          "firstKeys": [],
+          "sample": "\"2_846\""
+        },
+        {
+          "path": "$.data.dmsg.51.m",
+          "length": 19,
+          "firstKeys": [],
+          "sample": "\"2_852\""
+        },
+        {
+          "path": "$.data.dmsg.73.m",
+          "length": 12,
+          "firstKeys": [],
+          "sample": "\"2_912\""
+        },
+        {
+          "path": "$.data.dmsg.80.m",
+          "length": 14,
+          "firstKeys": [],
+          "sample": "\"2_720\""
+        },
+        {
+          "path": "$.data.dmsg.81.m",
+          "length": 13,
+          "firstKeys": [],
+          "sample": "\"2_88\""
+        }
+      ]
+    },
+    {
+      "kind": "response",
+      "url": "https://logpose-sentry.iddaa.com/api/2/envelope/?sentry_version=7&sentry_key=0d403ba7ca20c4465122a86665ac87f5&sentry_client=sentry.javascript.nextjs%2F8.55.2",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 2,
+      "jsonKeys": [],
+      "largeArrays": [],
+      "textStart": "{}"
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/events?st=1&type=1&version=0",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 49174,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [
+        {
+          "path": "$.data.events",
+          "length": 214,
+          "firstKeys": [
+            "i",
+            "bri",
+            "v",
+            "hn",
+            "an",
+            "sid",
+            "s",
+            "bp",
+            "il",
+            "mbc",
+            "kOdd",
+            "m",
+            "ci",
+            "oc",
+            "d",
+            "hc",
+            "mpi",
+            "bgi",
+            "hi"
+          ],
+          "sample": "{\"i\":3331491,\"bri\":72083156,\"v\":1039600093,\"hn\":\"Z Belgrade\",\"an\":\"Radnicki\",\"sid\":1,\"s\":0,\"bp\":0,\"il\":true,\"mbc\":1,\"kOdd\":true,\"m\":[],\"ci\":5578,\"oc\":0,\"d\":1798290000,\"hc\":false,\"mpi\":3433071,\"bgi\":\"14109761\",\"hi\":false}"
+        }
+      ]
+    },
+    {
+      "kind": "response",
+      "url": "https://sportsbookv2.iddaa.com/sportsbook/played-event-percentage?sportType=1",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 4105,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [],
+      "textStart": "{\"isSuccess\":true,\"data\":{\"3375898\":9.39,\"3375096\":9.32,\"3375644\":6.30,\"3378001\":5.20,\"3373234\":4.49,\"3375412\":3.67,\"3375633\":3.23,\"3374831\":2.68,\"3400474\":2.38,\"3375012\":2.02,\"3375718\":1.79,\"3400475\":1.72,\"3375681\":1.44,\"3375206\":1.38,\"3373219\":1.37,\"3375157\":1.34,\"3374866\":1.30,\"3374415\":1.30,\"3374926\":1.25,\"3375117\":1.20,\"3375822\":1.16,\"3375751\":1.13,\"3372892\":0.99,\"3375932\":0.93,\"3377957\":0.87,\"3375235\":0.87,\"3375781\":0.85,\"3375253\":0.82,\"3374369\":0.81,\"3375413\":0.79,\"3374569\":0.75,\"3375623\":0.68,\"3374870\":0.68,\"3374830\":0.65,\"3374428\":0.62,\"3377997\":0.62,\"3374852\":0.59,\"3374510\":0.58,\"3375552\":0.57,\"3374315\":0.56,\"3374940\":0.56,\"3377956\":0.54,\"3375656\":0.53,\"3375000\":0.51,\"3375371\":0.50"
+    },
+    {
+      "kind": "response",
+      "url": "https://www.clarity.ms/tag/gjtihtj2e9?ref=npm",
+      "status": 200,
+      "contentType": "application/x-javascript",
+      "bytes": 738
+    },
+    {
+      "kind": "response",
+      "url": "https://contentv2.iddaa.com/appconfig?platform=WEB",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 1730,
+      "jsonKeys": [
+        "isSuccess",
+        "data",
+        "message"
+      ],
+      "largeArrays": [],
+      "textStart": "{\"isSuccess\":true,\"data\":{\"platform\":\"WEB\",\"configValue\":{\"cookie\":true,\"coupon\":{\"predefinedCounts\":[5,10,25,50],\"terminalMaxEventCount\":15,\"mobileFastSelectValues\":[100,500,1000,5000,10000]},\"kingOdd\":true,\"darkMode\":true,\"livechat\":false,\"showCombo\":true,\"KingOddPage\":false,\"sorumluOyun\":true,\"shortbetslip\":true,\"summarytable\":true,\"desktoplivechat\":false,\"kingOddHighLight\":{\"sports\":{\"1\":{\"-1\":{\"preValue\":\"3,8\",\"preDetail\":\"3,8\",\"liveDetail\":\"3,8\"}},\"2\":{\"-1\":{\"preValue\":\"3,8\",\"preDetail\":\"3,8\",\"liveDetail\":\"3,8\"},\"2179\":{\"preValue\":\"3,8\",\"preDetail\":\"3,8\",\"liveDetail\":\"3,8\"},\"2180\":{\"preValue\":\"3,8\",\"preDetail\":\"3,8\",\"liveDetail\":\"3,8\"},\"2181\":{\"preValue\":\"3,8\",\"preDetail\":\"3,8\",\"liveDe"
+    },
+    {
+      "kind": "request",
+      "url": "https://www.googletagmanager.com/gtag/js?id=AW-712991826&cx=c&gtm=4e6c91h1",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://static.ads-twitter.com/uwt.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-HTP71TNEPJ&cx=c&gtm=4e6c91h1",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_isp7hsn6zwq8",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cdn.taboola.com/libtrc/unip/2095498/tfa.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s2.adform.net/banners/scripts/st/trackpoint-async.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/match-fav-even.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/king-icon-new.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-event-locked.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/country-flags/ar.png",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/country-flags/ec.png",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/country-flags/us.png",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-comment-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-play-icon.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/country-flags/mx.png",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/country-flags/jp.png",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/match-fav-even.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/king-icon-new.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-event-locked.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://bundles.efilli.com/iddaa.com.prod.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 230928
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/canli-ed6d978267ae6ddd.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/317-ea412072744f7d8d.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/%5BsportName%5D-bb4e662874bef6e1.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/country-flags/ar.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8478
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/country-flags/ec.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 12145
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/country-flags/us.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 8989
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-comment-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/bulletin/bulletin-play-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/country-flags/mx.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 10096
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/country-flags/jp.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 7133
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/4533-246e4d8041f2f741.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/5022-3ef49d2241c7b443.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/3831-6b98d72a2270aa89.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/2813-2e219fb647af9178.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/9263-26ae995d8991b199.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/index-c57cddd4db2a891f.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/1323-cc45b88f7cf23974.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8182-f801d38dded4b042.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/7755-05006a17bff075c7.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/4882-a7e1961ca5b42e8e.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/uye-ol-26fc6320625d5335.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8922-b75f321608ea9b9d.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/6313-3003030742b60800.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-skor/%5BsportName%5D-d8258e8e5036979a.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yazar-yorumlari-8c044d5bb9705944.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/populer-bahisler/%5BsportName%5D-e364566a10b80ed0.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/hazir-kuponlar-6d68df833c65bdd3.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-izle/%5B%5B...sportName%5D%5D-5a9c4fec093caeb0.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8919-96d05a7aa3c43f17.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/lig-analiz-7424ddc7af1548ae.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/spor-toto-047fa882c5c98042.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/2463-985aa8e2b1a0b698.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/kupon-takip-71ee17378b72f685.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8063-63fb3b41b2f3eab1.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/5130-746986f17267d032.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yardim-dea4c758d9cd128a.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://iddaa.com/images/logo-secondary.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://assets.efilli.com/efilli-logo-animated.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "status": 200,
+      "contentType": "application/x-javascript; charset=utf-8",
+      "bytes": 445545
+    },
+    {
+      "kind": "response",
+      "url": "https://www.googletagmanager.com/gtag/js?id=AW-712991826&cx=c&gtm=4e6c91h1",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 512906
+    },
+    {
+      "kind": "response",
+      "url": "https://cdn.taboola.com/libtrc/unip/2095498/tfa.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "bytes": 93984
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/canli-ed6d978267ae6ddd.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://941b395f-491d-9140-ee6e-1b350474f67d.dengagecdn.com/cross-domain-storage-hub.html",
+      "method": "GET",
+      "resourceType": "document",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_isp7hsn6zwq8",
+      "status": 200,
+      "contentType": "application/javascript",
+      "bytes": 62698
+    },
+    {
+      "kind": "response",
+      "url": "https://iddaa.com/images/logo-secondary.svg",
+      "status": 301,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://www.iddaa.com/images/logo-secondary.svg",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://static.ads-twitter.com/uwt.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "bytes": 70075
+    },
+    {
+      "kind": "request",
+      "url": "https://connect.facebook.net/signals/config/1115738573833965?v=2.9.447&r=stable&domain=www.iddaa.com&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.iddaa.com/images/logo-secondary.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-HTP71TNEPJ&cx=c&gtm=4e6c91h1",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 627153
+    },
+    {
+      "kind": "response",
+      "url": "https://assets.efilli.com/efilli-logo-animated.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/317-ea412072744f7d8d.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/%5BsportName%5D-bb4e662874bef6e1.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com/rmkt/collect/712991826/?random=1797115781639&cv=11&fst=1797115781639&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91h1v9166984184za20ozb812223841zd812223841xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.googleadservices.com/pagead/conversion/712991826/?random=1797115781749&cv=11&fst=1797115781749&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oid=GG_2067248647.1797115782&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.googleadservices.com/ccm/conversion/712991826/?random=1797115781749&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oid=GG_2067248647.1797115782&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=1122661921.1797115782&dt=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&tid=AW-712991826&en=page_view&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&scrsrc=www.googletagmanager.com&rnd=852735662.1797115782&navt=n&npa=0&gtm=45be6c91h1v9166984184za20ozb812223841zd812223841xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&tft=1797115781782&tfd=3368&tids=AW-712991826&fmt=8",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1122661921.1797115782&gtm=45be6c91h1v9166984184za20ozb812223841zd812223841xecxf1&fmt=8",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://s2.adform.net/banners/scripts/st/trackpoint-async.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 82937
+    },
+    {
+      "kind": "response",
+      "url": "https://scripts.clarity.ms/0.8.78/clarity.js",
+      "status": 200,
+      "contentType": "application/javascript;charset=utf-8",
+      "bytes": 74003
+    },
+    {
+      "kind": "request",
+      "url": "https://mpc-prod-24-s6uit34pua-uw.a.run.app/events?cee=no",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"image_url\\\":[{\\\"rid\\\":\\\"1292623059626920\\\",\\\"v\\\":[\\\"https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ffutbol.png&w=48&q=75\\\"]}],\\\"page_title\\\":[{\\\"rid\\\":\\\"1442631127240336\\\",\\\"v\\\":[\\\"Canlı iddaa & Canlı Bahis Oyna\\\"]},{\\\"rid\\\":\\\"1974177390221441\\\",\\\"v\\\":[\\\"Canlı iddaa - Canlı Bahis Oyna | iddaa.com\\\"]}],\\\"page_description\\\":[{\\\"rid\\\":\\\"908230065683338\\\",\\\"v\\\":[\\\"Canlı iddaa oynamak ve yüksek oranlarla canlı bahis yapmak"
+    },
+    {
+      "kind": "request",
+      "url": "https://connect.facebook.net/signals/config/1770781640021175?v=2.9.447&r=stable&domain=www.iddaa.com&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4B_____8O4AA-CL___V_______fD-sf8ySAACBA",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://connect.facebook.net/signals/config/1115738573833965?v=2.9.447&r=stable&domain=www.iddaa.com&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA",
+      "status": 200,
+      "contentType": "application/x-javascript; charset=utf-8",
+      "bytes": 702931
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=1122661921.1797115782&dt=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&tid=AW-712991826&en=page_view&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&scrsrc=www.googletagmanager.com&rnd=852735662.1797115782&navt=n&npa=0&gtm=45be6c91h1v9166984184za20ozb812223841zd812223841xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&tft=1797115781782&tfd=3368&tids=AW-712991826&fmt=8",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com/rmkt/collect/712991826/?random=1797115781639&cv=11&fst=1797115781639&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c91h1v9166984184za20ozb812223841zd812223841xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.googleadservices.com/ccm/conversion/712991826/?random=1797115781749&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oid=GG_2067248647.1797115782&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 35
+    },
+    {
+      "kind": "response",
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1122661921.1797115782&gtm=45be6c91h1v9166984184za20ozb812223841zd812223841xecxf1&fmt=8",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://www.facebook.com/tr/",
+      "method": "POST",
+      "resourceType": "document",
+      "postData": "id=1115738573833965&ev=PageView&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rl=&if=false&ts=1797115782013&iw=false&sw=1440&sh=1000&v=2.9.447&r=stable&ec=0&o=4126&aems=0%3B0&fbp=fb.1.1797115781975.511024785876507167&eid=ob3_plugin-set_fc2f158c64122a96e4d3edbdee3b25f25aecdc9008f27b6e8b3eb1fba2f730b9&cs_est=true&ler=empty&cdl=API_unavailable&pmd%5Btitle%5D=Canl%C4%B1+iddaa+-+Canl%C4%B1+Bahis+Oyna+%7C+iddaa.com&pmd%5Blocale%5D=tr&pmd%5Bdescription%5D=Canl%C4%B1+iddaa+oynamak+ve+y%C3%BC"
+    },
+    {
+      "kind": "request",
+      "url": "https://trc.taboola.com/2095498/trc/3/json?tim=1797115782128&data=%7B%22id%22%3A22%2C%22ii%22%3A%22%2Fprogram%2Fcanli%2Ffutbol%22%2C%22it%22%3A%22video%22%2C%22sd%22%3Anull%2C%22ui%22%3Anull%2C%22vi%22%3A1797115782088%2C%22cv%22%3A%2220261206-15-RELEASE%22%2C%22uiv%22%3A%22default%22%2C%22u%22%3A%22https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol%22%2C%22e%22%3Anull%2C%22cb%22%3A%22TFASC.trkCallback%22%2C%22qs%22%3A%22%22%2C%22r%22%3A%5B%7B%22li%22%3A%22rbox-tracking%22%2C%22s%22%3A0%2C%22uim%22%3A%22rbox-tracking%3Apub%3Danalyticahouse-iddaacom-sc%3Aabp%3D0%22%2C%22uip%22%3A%22rbox-tracking%22%2C%22orig_uip%22%3A%22rbox-tracking%22%7D%5D%2C%22mpvd%22%3A%7B%22en%22%3A%22page_view%22%2C%22tim%22%3A1797115782124%2C%22ref%22%3Anull%2C%22item-url%22%3A%22https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol%22%2C%22tos%22%3A6%2C%22ssd%22%3A1%2C%22scd%22%3A0%2C%22it%22%3A%22JS_PIXEL%22%2C%22supv%22%3Atrue%7D%7D&pubit=i",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/712991826/?random=40275426&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkgKEQiA_vPYBhDJzYmb59n25O4BEjMA9smSvb8fBoNMOR1j1A1NcCphLii7x_GfcgwWOLANNNzCaMDwt3wPPptfwgw412Q_T6Dw_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bEC&cerd=ChjI7L4toZ2_Lcyjvy2_pb8txq2_LYu8vy0&eitems=ChAIgP7z2AYQ1e_I3s7WhacKEh0AVeWrnyqh-ddS4CCiP-SBHLga3KTn4S7mK7Buew&fsk=ChAIgP7z2AYQ9465ntiFl5tFEiwAWM8CYFOjE4um2Y8dzkxOAujP9y-e4JJikivpREfOrMxuj7PIIY4qZZcEiBoCBRE&pscrd=IhMI-d3m_vnOmAMVTdBEBx3i3TEhOhZodHRwczovL3d3dy5pZGRhYS5jb20vQldDaEFJZ1A3ejJBWVFpS2ZNNE5XVnpfa3lFaTBBRHlBdHJWRlEzUk5Wa3VySGJSNTF2Y0pyY0dybDh0OGIxb3Q0dDJvbDEta0Y2ajZmUEtrdjlCN0I0VEF6DAgJYggIABAAGAAgAA",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://mpc-pilot-1-s6uit34pua-uc.a.run.app/events?cee=no",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"image_url\\\":[{\\\"rid\\\":\\\"1292623059626920\\\",\\\"v\\\":[\\\"https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ffutbol.png&w=48&q=75\\\"]}],\\\"page_title\\\":[{\\\"rid\\\":\\\"1442631127240336\\\",\\\"v\\\":[\\\"Canlı iddaa & Canlı Bahis Oyna\\\"]},{\\\"rid\\\":\\\"1974177390221441\\\",\\\"v\\\":[\\\"Canlı iddaa - Canlı Bahis Oyna | iddaa.com\\\"]}],\\\"page_description\\\":[{\\\"rid\\\":\\\"908230065683338\\\",\\\"v\\\":[\\\"Canlı iddaa oynamak ve yüksek oranlarla canlı bahis yapmak"
+    },
+    {
+      "kind": "response",
+      "url": "https://www.facebook.com/tr/",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://mpc-prod-24-s6uit34pua-uw.a.run.app/events?cee=no",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"event_name\":\"direct_sessions\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"image_url\\\":[{\\\"rid\\\":\\\"1292623059626920\\\",\\\"v\\\":[\\\"https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ffutbol.png&w=48&q=75\\\"]}],\\\"page_title\\\":[{\\\"rid\\\":\\\"1442631127240336\\\",\\\"v\\\":[\\\"Canlı iddaa & Canlı Bahis Oyna\\\"]},{\\\"rid\\\":\\\"1974177390221441\\\",\\\"v\\\":[\\\"Canlı iddaa - Canlı Bahis Oyna | iddaa.com\\\"]}],\\\"page_description\\\":[{\\\"rid\\\":\\\"908230065683338\\\",\\\"v\\\":[\\\"Canlı iddaa oynamak ve yüksek oranlarla canlı bahis"
+    },
+    {
+      "kind": "request",
+      "url": "https://mpc-pilot-1-s6uit34pua-uc.a.run.app/events?cee=no",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"event_name\":\"direct_sessions\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"image_url\\\":[{\\\"rid\\\":\\\"1292623059626920\\\",\\\"v\\\":[\\\"https://www.iddaa.com/_next/image?url=%2Fimages%2Fsports%2Ffutbol.png&w=48&q=75\\\"]}],\\\"page_title\\\":[{\\\"rid\\\":\\\"1442631127240336\\\",\\\"v\\\":[\\\"Canlı iddaa & Canlı Bahis Oyna\\\"]},{\\\"rid\\\":\\\"1974177390221441\\\",\\\"v\\\":[\\\"Canlı iddaa - Canlı Bahis Oyna | iddaa.com\\\"]}],\\\"page_description\\\":[{\\\"rid\\\":\\\"908230065683338\\\",\\\"v\\\":[\\\"Canlı iddaa oynamak ve yüksek oranlarla canlı bahis"
+    },
+    {
+      "kind": "response",
+      "url": "https://www.googleadservices.com/pagead/conversion/712991826/?random=1797115781749&cv=11&fst=1797115781749&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&bttype=purchase&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oid=GG_2067248647.1797115782&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+      "status": 200,
+      "contentType": "application/json; charset=UTF-8",
+      "bytes": 3342
+    },
+    {
+      "kind": "response",
+      "url": "https://connect.facebook.net/signals/config/1770781640021175?v=2.9.447&r=stable&domain=www.iddaa.com&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4B_____8O4AA-CL___V_______fD-sf8ySAACBA",
+      "status": 200,
+      "contentType": "application/x-javascript; charset=utf-8",
+      "bytes": 185649
+    },
+    {
+      "kind": "request",
+      "url": "https://www.facebook.com/tr/",
+      "method": "POST",
+      "resourceType": "document",
+      "postData": "id=1770781640021175&ev=PageView&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rl=&if=false&ts=1797115782209&iw=false&sw=1440&sh=1000&v=2.9.447&r=stable&ec=0&o=4126&aems=0%3B0&fbp=fb.1.1797115781975.511024785876507167&eid=ob3_plugin-set_17e97708ef4f68f2b28ba06bc6bbfa0d9c9ba2d6bb1214e7fcb644f371960dd0&cs_est=true&ler=empty&cdl=API_unavailable&pmd%5Btitle%5D=Canl%C4%B1+iddaa+-+Canl%C4%B1+Bahis+Oyna+%7C+iddaa.com&pmd%5Blocale%5D=tr&pmd%5Bdescription%5D=Canl%C4%B1+iddaa+oynamak+ve+y%C3%BC"
+    },
+    {
+      "kind": "request",
+      "url": "https://www.facebook.com/tr/",
+      "method": "POST",
+      "resourceType": "document",
+      "postData": "id=1115738573833965&ev=direct_sessions&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rl=&if=false&ts=1797115782236&iw=false&sw=1440&sh=1000&v=2.9.447&r=stable&ec=1&o=4126&aems=0%3B0&fbp=fb.1.1797115781975.511024785876507167&eid=ob3_plugin-set_7842d0cc4a5841c6eb6eff1f8480c3f7c8ac389c42d616a6242968ca38cc4eb7&ler=empty&cdl=API_unavailable&pmd%5Blocale%5D=tr&pmd%5Bdescription%5D=Canl%C4%B1+iddaa+oynamak+ve+y%C3%BCksek+oranlarla+canl%C4%B1+bahis+yapmak+i%C3%A7in+iddaa.com%21+Canl%C4%B1+fu"
+    },
+    {
+      "kind": "request",
+      "url": "https://www.facebook.com/tr/",
+      "method": "POST",
+      "resourceType": "document",
+      "postData": "id=1770781640021175&ev=direct_sessions&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rl=&if=false&ts=1797115782259&iw=false&sw=1440&sh=1000&v=2.9.447&r=stable&ec=1&o=4126&aems=0%3B0&fbp=fb.1.1797115781975.511024785876507167&eid=ob3_plugin-set_4b7ce33eb2daf239349331c51df44509d2aec09506e98d6c93fd34e5a94cace0&ler=empty&cdl=API_unavailable&pmd%5Blocale%5D=tr&pmd%5Bdescription%5D=Canl%C4%B1+iddaa+oynamak+ve+y%C3%BCksek+oranlarla+canl%C4%B1+bahis+yapmak+i%C3%A7in+iddaa.com%21+Canl%C4%B1+fu"
+    },
+    {
+      "kind": "request",
+      "url": "https://alb.reddit.com/rp?id=a2_isp7hsn6zwq8&event=PageVisit",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "ts=1797115782355&id=a2_isp7hsn6zwq8&event=PageVisit&uuid=b4a8e2c7-d37d-4f8d-8c03-488b61305f1c&integration=reddit&opt_out=0&sh=1440&sw=1000&v=rdt_ee540af4&esurl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-1.src_pid-1.pms-1&mthd=POST&pm=%7B%22meta%22%3A%7B%22title%22%3A%22Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com%22%2C%22description%22%3A%22Canl%C4%B1%20iddaa%20oynamak%20ve%20y%C3%BCksek%20oranlarla%20canl%C4%B1%20bahi"
+    },
+    {
+      "kind": "response",
+      "url": "https://www.facebook.com/tr/",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.facebook.com/tr/",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.facebook.com/tr/",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-HTP71TNEPJ&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&_p=1797115778521&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=468573200&_eu=AAAAAGAC&cid=307762013.1797115783&ec_mode=a&frm=0&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=tr-tr&gaf=2&_s=1&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737&sid=1797115782&sct=1&seg=0&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&dt=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&en=page_view&_fv=1&_nsi=1&_ss=1&ep.PageName=%2Fprogram%2Fcanli%2Ffutbol&epn.LoginStatus=0&ep.virtualPageURL=%2Fprogram%2Fcanli%2Ffutbol&tfd=4224",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-HTP71TNEPJ&cid=307762013.1797115783&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&rcb=14&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737",
+      "method": "POST",
+      "resourceType": "ping",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com.tr/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-HTP71TNEPJ&cid=307762013.1797115783&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&rcb=14&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737&z=986876730",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://track.adform.net/Serving/TrackPoint/?pm=3843639&ADFdivider=%7C&ord=303086909779&ADFtpmode=2&loc=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&Set1=tr-TR%7Ctr-TR%7C1440x1000%7C24",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com.tr/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-HTP71TNEPJ&cid=307762013.1797115783&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&rcb=14&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737&z=986876730",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 42
+    },
+    {
+      "kind": "request",
+      "url": "https://cdn.taboola.com/scripts/cds-pips.js?dc=il&d=d",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cdn.taboola.com/scripts/eid.es5.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cdn.taboola.com/scripts/eid-ls-new.es5.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=realize&google_hm=OWU1ZmQ1NjctZWZhNi00OGVlLTkyZmYtOGQyZTY4MGI4NWEzLXR1Y3QxMjE3NTUwNw&google_cm&&gdpr=0&gdpr_consent=&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=3&event=%7B%7D&event_id=0826c29e-35a6-42c7-bd02-1217d7c44835&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&tw_session_start=1&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=3&event=%7B%7D&event_id=0826c29e-35a6-42c7-bd02-1217d7c44835&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&tw_session_start=1&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://trc.taboola.com/2095498/trc/3/json?tim=1797115782128&data=%7B%22id%22%3A22%2C%22ii%22%3A%22%2Fprogram%2Fcanli%2Ffutbol%22%2C%22it%22%3A%22video%22%2C%22sd%22%3Anull%2C%22ui%22%3Anull%2C%22vi%22%3A1797115782088%2C%22cv%22%3A%2220261206-15-RELEASE%22%2C%22uiv%22%3A%22default%22%2C%22u%22%3A%22https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol%22%2C%22e%22%3Anull%2C%22cb%22%3A%22TFASC.trkCallback%22%2C%22qs%22%3A%22%22%2C%22r%22%3A%5B%7B%22li%22%3A%22rbox-tracking%22%2C%22s%22%3A0%2C%22uim%22%3A%22rbox-tracking%3Apub%3Danalyticahouse-iddaacom-sc%3Aabp%3D0%22%2C%22uip%22%3A%22rbox-tracking%22%2C%22orig_uip%22%3A%22rbox-tracking%22%7D%5D%2C%22mpvd%22%3A%7B%22en%22%3A%22page_view%22%2C%22tim%22%3A1797115782124%2C%22ref%22%3Anull%2C%22item-url%22%3A%22https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol%22%2C%22tos%22%3A6%2C%22ssd%22%3A1%2C%22scd%22%3A0%2C%22it%22%3A%22JS_PIXEL%22%2C%22supv%22%3Atrue%7D%7D&pubit=i",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "bytes": 10443
+    },
+    {
+      "kind": "response",
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/712991826/?random=40275426&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkgKEQiA_vPYBhDJzYmb59n25O4BEjMA9smSvb8fBoNMOR1j1A1NcCphLii7x_GfcgwWOLANNNzCaMDwt3wPPptfwgw412Q_T6Dw_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bEC&cerd=ChjI7L4toZ2_Lcyjvy2_pb8txq2_LYu8vy0&eitems=ChAIgP7z2AYQ1e_I3s7WhacKEh0AVeWrnyqh-ddS4CCiP-SBHLga3KTn4S7mK7Buew&fsk=ChAIgP7z2AYQ9465ntiFl5tFEiwAWM8CYFOjE4um2Y8dzkxOAujP9y-e4JJikivpREfOrMxuj7PIIY4qZZcEiBoCBRE&pscrd=IhMI-d3m_vnOmAMVTdBEBx3i3TEhOhZodHRwczovL3d3dy5pZGRhYS5jb20vQldDaEFJZ1A3ejJBWVFpS2ZNNE5XVnpfa3lFaTBBRHlBdHJWRlEzUk5Wa3VySGJSNTF2Y0pyY0dybDh0OGIxb3Q0dDJvbDEta0Y2ajZmUEtrdjlCN0I0VEF6DAgJYggIABAAGAAgAA",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com/pagead/1p-conversion/712991826/?random=40275426&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkgKEQiA_vPYBhDJzYmb59n25O4BEjMA9smSvb8fBoNMOR1j1A1NcCphLii7x_GfcgwWOLANNNzCaMDwt3wPPptfwgw412Q_T6Dw_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bEC&cerd=ChjI7L4toZ2_Lcyjvy2_pb8txq2_LYu8vy0&fsk=ChAIgP7z2AYQ9465ntiFl5tFEiwAWM8CYFOjE4um2Y8dzkxOAujP9y-e4JJikivpREfOrMxuj7PIIY4qZZcEiBoCBRE&pscrd=IhMI-d3m_vnOmAMVTdBEBx3i3TEhOhZodHRwczovL3d3dy5pZGRhYS5jb20vQldDaEFJZ1A3ejJBWVFpS2ZNNE5XVnpfa3lFaTBBRHlBdHJWRlEzUk5Wa3VySGJSNTF2Y0pyY0dybDh0OGIxb3Q0dDJvbDEta0Y2ajZmUEtrdjlCN0I0VEF6DAgJYggIABAAGAAgAA&is_vtc=1&cid=CAQS1AEAogo4dRdG_dgL_9AOdc451tOD5RWSjvgWvsS-q697LM34bu2ep_6kpflBhK9bDcVnegPX_6_w5kbg5ODPOQrt3ijerVmnDm2bfNLbYJqJ__ZJ3Ksc4D8aukqsKjd1sPIR3pWvi6GPRUa-n0-ZTHedGSPvp3PxW8EmdyFIWFlOnNkOR3dYIBX5YiplZCwz2Z7bktuEbyZp-H492HZ0L_sv--HrCI_-QR0KA5nGLnBLtVneP2pGEjJ9EnIiINKZN-MJChXZYktpwyzT6wIZDurhLiiOPg&eitems=ChAIgP7z2AYQ1e_I3s7WhacKEh0AVeWrn9LE7FFh00xteTeE7t8bSIFVCfnEvC5dqg&random=685122586",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-HTP71TNEPJ&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&_p=1797115778521&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=468573200&_eu=AAAAAGAC&cid=307762013.1797115783&ec_mode=a&frm=0&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=tr-tr&gaf=2&_s=1&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737&sid=1797115782&sct=1&seg=0&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&dt=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&en=page_view&_fv=1&_nsi=1&_ss=1&ep.PageName=%2Fprogram%2Fcanli%2Ffutbol&epn.LoginStatus=0&ep.virtualPageURL=%2Fprogram%2Fcanli%2Ffutbol&tfd=4224",
+      "status": 204,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com/pagead/1p-conversion/712991826/?random=40275426&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkgKEQiA_vPYBhDJzYmb59n25O4BEjMA9smSvb8fBoNMOR1j1A1NcCphLii7x_GfcgwWOLANNNzCaMDwt3wPPptfwgw412Q_T6Dw_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bEC&cerd=ChjI7L4toZ2_Lcyjvy2_pb8txq2_LYu8vy0&fsk=ChAIgP7z2AYQ9465ntiFl5tFEiwAWM8CYFOjE4um2Y8dzkxOAujP9y-e4JJikivpREfOrMxuj7PIIY4qZZcEiBoCBRE&pscrd=IhMI-d3m_vnOmAMVTdBEBx3i3TEhOhZodHRwczovL3d3dy5pZGRhYS5jb20vQldDaEFJZ1A3ejJBWVFpS2ZNNE5XVnpfa3lFaTBBRHlBdHJWRlEzUk5Wa3VySGJSNTF2Y0pyY0dybDh0OGIxb3Q0dDJvbDEta0Y2ajZmUEtrdjlCN0I0VEF6DAgJYggIABAAGAAgAA&is_vtc=1&cid=CAQS1AEAogo4dRdG_dgL_9AOdc451tOD5RWSjvgWvsS-q697LM34bu2ep_6kpflBhK9bDcVnegPX_6_w5kbg5ODPOQrt3ijerVmnDm2bfNLbYJqJ__ZJ3Ksc4D8aukqsKjd1sPIR3pWvi6GPRUa-n0-ZTHedGSPvp3PxW8EmdyFIWFlOnNkOR3dYIBX5YiplZCwz2Z7bktuEbyZp-H492HZ0L_sv--HrCI_-QR0KA5nGLnBLtVneP2pGEjJ9EnIiINKZN-MJChXZYktpwyzT6wIZDurhLiiOPg&eitems=ChAIgP7z2AYQ1e_I3s7WhacKEh0AVeWrn9LE7FFh00xteTeE7t8bSIFVCfnEvC5dqg&random=685122586",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com.tr/pagead/1p-conversion/712991826/?random=40275426&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkgKEQiA_vPYBhDJzYmb59n25O4BEjMA9smSvb8fBoNMOR1j1A1NcCphLii7x_GfcgwWOLANNNzCaMDwt3wPPptfwgw412Q_T6Dw_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bEC&cerd=ChjI7L4toZ2_Lcyjvy2_pb8txq2_LYu8vy0&fsk=ChAIgP7z2AYQ9465ntiFl5tFEiwAWM8CYFOjE4um2Y8dzkxOAujP9y-e4JJikivpREfOrMxuj7PIIY4qZZcEiBoCBRE&is_vtc=1&cid=CAQS1AEAogo4dRdG_dgL_9AOdc451tOD5RWSjvgWvsS-q697LM34bu2ep_6kpflBhK9bDcVnegPX_6_w5kbg5ODPOQrt3ijerVmnDm2bfNLbYJqJ__ZJ3Ksc4D8aukqsKjd1sPIR3pWvi6GPRUa-n0-ZTHedGSPvp3PxW8EmdyFIWFlOnNkOR3dYIBX5YiplZCwz2Z7bktuEbyZp-H492HZ0L_sv--HrCI_-QR0KA5nGLnBLtVneP2pGEjJ9EnIiINKZN-MJChXZYktpwyzT6wIZDurhLiiOPg&eitems=ChAIgP7z2AYQ1e_I3s7WhacKEh0AVeWrn9LE7FFh00xteTeE7t8bSIFVCfnEvC5dqg&random=685122586&ipr=y&pscrd=IhMI-d3m_vnOmAMVTdBEBx3i3TEhOhZodHRwczovL3d3dy5pZGRhYS5jb20vQldDaEFJZ1A3ejJBWVFpS2ZNNE5XVnpfa3lFaTBBRHlBdHJWRlEzUk5Wa3VySGJSNTF2Y0pyY0dybDh0OGIxb3Q0dDJvbDEta0Y2ajZmUEtrdjlCN0I0VEF6DAgJYggIABAAGAAgAIIBE3ABiAEB4gEBAvEBVcENuBPr4j8",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=realize&google_hm=OWU1ZmQ1NjctZWZhNi00OGVlLTkyZmYtOGQyZTY4MGI4NWEzLXR1Y3QxMjE3NTUwNw&google_cm&&gdpr=0&gdpr_consent=&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 447
+    },
+    {
+      "kind": "request",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=realize&google_hm=OWU1ZmQ1NjctZWZhNi00OGVlLTkyZmYtOGQyZTY4MGI4NWEzLXR1Y3QxMjE3NTUwNw&google_cm=&gdpr=0&gdpr_consent=&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&google_tc=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://track.adform.net/Serving/TrackPoint/?pm=3843639&ADFdivider=%7C&ord=303086909779&ADFtpmode=2&loc=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&Set1=tr-TR%7Ctr-TR%7C1440x1000%7C24",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://track.adform.net/Serving/TrackPoint/?CC=1&pm=3843639&ADFdivider=%7C&ord=303086909779&ADFtpmode=2&loc=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&Set1=tr-TR%7Ctr-TR%7C1440x1000%7C24",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://mpc-prod-24-s6uit34pua-uw.a.run.app/events?cee=no",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://mpc-pilot-1-s6uit34pua-uc.a.run.app/events?cee=no",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://a.clarity.ms/collect",
+      "method": "POST",
+      "resourceType": "xhr",
+      "postData": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\n�R�n�@\u0010~�՜�4�wv�k/�\u0012T�Q�Tj�8��j\u0001\u0003\u0006c#cD۴y��C\u001f�\u001ac��z\u000f���o�{�\u0002�\u001ed�Ei\u0006H(Q�D��r��T�\u0000a��;��\\S�k\u0010?�v��4����\u0012��U\bѲ9�Ƕٴ�\u0010/C]����-�\nr�\u0000c�U�\u0019�Q\t:IY��\u001a$�ZHJy��\f)G��Cm\u0010�_\u001e^\u0000=H@��\u000f\u001e\u001e��S󽬪\u0010'�\u00147�^5��x�\t����yY[3\u0011_�\u0019���*�����D���������#���\u0017�}��7#1ݶ͡�)q��'^�:��\u00029\u0012��C���4���_��\u0015�bP�ö<�O�� ~��u G�\u001e��v���%��7�mX��\u000brT\n=\f�Y�6��e�\u001e��nt7�oC�zs|�\u001eYy>��탸\u0012E���q�ȒbO�\u001e\fwSY��\u001c�\u001b\u0004ͥߝ��X�\u000f�.ԋs������\u000f�\u000b����P�\n���?L�\u0005�D���(I3e��o�Qk4h3LP��r)2E����\u000e&\n/B\u0019T\tGY�mʹ��Z��1�a��l�+浶hѻ\f��\u0007��<B��\u0000�'\u0010�\r\u0003\u0000\u0000"
+    },
+    {
+      "kind": "response",
+      "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-HTP71TNEPJ&cid=307762013.1797115783&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&rcb=14&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737",
+      "status": 204,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://mpc-pilot-1-s6uit34pua-uc.a.run.app/events?cee=no",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://pips.taboola.com/",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://mpc-prod-24-s6uit34pua-uw.a.run.app/events?cee=no",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com.tr/pagead/1p-conversion/712991826/?random=40275426&cv=11&fst=1797115781749&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6c91h1v9166984184z8812223841za20gzb812223841zd812223841xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385422~123322203~124706729~124706737&u_w=1440&u_h=1000&url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&rcb=7&label=z1xxCKHp-sMBENLI_dMC&frm=0&tiba=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&value=0&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1122661921.1797115782&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=a&oidsrc=3&ecsid=50338412.1797115782&_tu=CBA&gcl_ctr=1~0~0~0&gap.dlst=0&gap.dlsc=0&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkgKEQiA_vPYBhDJzYmb59n25O4BEjMA9smSvb8fBoNMOR1j1A1NcCphLii7x_GfcgwWOLANNNzCaMDwt3wPPptfwgw412Q_T6Dw_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bEC&cerd=ChjI7L4toZ2_Lcyjvy2_pb8txq2_LYu8vy0&fsk=ChAIgP7z2AYQ9465ntiFl5tFEiwAWM8CYFOjE4um2Y8dzkxOAujP9y-e4JJikivpREfOrMxuj7PIIY4qZZcEiBoCBRE&is_vtc=1&cid=CAQS1AEAogo4dRdG_dgL_9AOdc451tOD5RWSjvgWvsS-q697LM34bu2ep_6kpflBhK9bDcVnegPX_6_w5kbg5ODPOQrt3ijerVmnDm2bfNLbYJqJ__ZJ3Ksc4D8aukqsKjd1sPIR3pWvi6GPRUa-n0-ZTHedGSPvp3PxW8EmdyFIWFlOnNkOR3dYIBX5YiplZCwz2Z7bktuEbyZp-H492HZ0L_sv--HrCI_-QR0KA5nGLnBLtVneP2pGEjJ9EnIiINKZN-MJChXZYktpwyzT6wIZDurhLiiOPg&eitems=ChAIgP7z2AYQ1e_I3s7WhacKEh0AVeWrn9LE7FFh00xteTeE7t8bSIFVCfnEvC5dqg&random=685122586&ipr=y&pscrd=IhMI-d3m_vnOmAMVTdBEBx3i3TEhOhZodHRwczovL3d3dy5pZGRhYS5jb20vQldDaEFJZ1A3ejJBWVFpS2ZNNE5XVnpfa3lFaTBBRHlBdHJWRlEzUk5Wa3VySGJSNTF2Y0pyY0dybDh0OGIxb3Q0dDJvbDEta0Y2ajZmUEtrdjlCN0I0VEF6DAgJYggIABAAGAAgAIIBE3ABiAEB4gEBAvEBVcENuBPr4j8",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://cdn.taboola.com/scripts/cds-pips.js?dc=il&d=d",
+      "status": 200,
+      "contentType": "application/javascript",
+      "bytes": 4066
+    },
+    {
+      "kind": "response",
+      "url": "https://alb.reddit.com/rp?id=a2_isp7hsn6zwq8&event=PageVisit",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://cdn.taboola.com/scripts/eid-ls-new.es5.js",
+      "status": 200,
+      "contentType": "application/javascript",
+      "bytes": 10499
+    },
+    {
+      "kind": "response",
+      "url": "https://cdn.taboola.com/scripts/eid.es5.js",
+      "status": 200,
+      "contentType": "application/javascript",
+      "bytes": 21861
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/317-ea412072744f7d8d.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/%5BsportName%5D-bb4e662874bef6e1.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/89e220fef5ddf627.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/42494296266e0a58.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/00762c2688b510e7.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/4533-246e4d8041f2f741.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/5022-3ef49d2241c7b443.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/3831-6b98d72a2270aa89.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/2813-2e219fb647af9178.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/9263-26ae995d8991b199.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/index-c57cddd4db2a891f.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/a0ddb9f1a1f2a028.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/3b4882cd2c20538d.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/1323-cc45b88f7cf23974.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8182-f801d38dded4b042.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/7755-05006a17bff075c7.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/4882-a7e1961ca5b42e8e.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/uye-ol-26fc6320625d5335.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/590358334c9d4b71.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8922-b75f321608ea9b9d.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/6313-3003030742b60800.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-skor/%5BsportName%5D-d8258e8e5036979a.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/86166f5f0398131a.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/c5e7801de98a3325.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yazar-yorumlari-8c044d5bb9705944.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/d175f575503a18de.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/populer-bahisler/%5BsportName%5D-e364566a10b80ed0.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/339361d970cd4180.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/hazir-kuponlar-6d68df833c65bdd3.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/css/f7d85424536c6535.css",
+      "method": "GET",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-izle/%5B%5B...sportName%5D%5D-5a9c4fec093caeb0.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8919-96d05a7aa3c43f17.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/lig-analiz-7424ddc7af1548ae.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/317-ea412072744f7d8d.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 7231
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/spor-toto-047fa882c5c98042.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/2463-985aa8e2b1a0b698.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/kupon-takip-71ee17378b72f685.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/8063-63fb3b41b2f3eab1.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/5130-746986f17267d032.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yardim-dea4c758d9cd128a.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/canli-ed6d978267ae6ddd.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=realize&google_hm=OWU1ZmQ1NjctZWZhNi00OGVlLTkyZmYtOGQyZTY4MGI4NWEzLXR1Y3QxMjE3NTUwNw&google_cm=&gdpr=0&gdpr_consent=&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&google_tc=",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 396
+    },
+    {
+      "kind": "request",
+      "url": "https://trc.taboola.com/sg/google-authorized-buyers/1/um?gdpr=0&gdpr_consent=&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&google_gid=CAESEECpDaqcftHD2oOufeZC-KU&google_cver=1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=3&event=%7B%7D&event_id=0826c29e-35a6-42c7-bd02-1217d7c44835&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&tw_session_start=1&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "status": 200,
+      "contentType": "image/gif;charset=utf-8",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://t.co/1/i/adsct?bci=4&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=3&event=%7B%7D&event_id=0826c29e-35a6-42c7-bd02-1217d7c44835&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&tw_session_start=1&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "status": 200,
+      "contentType": "image/gif;charset=utf-8",
+      "bytes": 43
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/imatch/pixels?bt=0&uid=688075182447142915&agencyId=5784&advertiserId=2225726&src=tp&rnd=953734",
+      "method": "GET",
+      "resourceType": "document",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://server.seadform.net/serving/cookie/sync/?uid=688075182447142915&stamp=ZmLXvW8B8yEDvP-67D9Y4w2",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/89e220fef5ddf627.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 41931
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/42494296266e0a58.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 58799
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/00762c2688b510e7.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 24574
+    },
+    {
+      "kind": "response",
+      "url": "https://pips.taboola.com/",
+      "status": 200,
+      "contentType": "",
+      "bytes": 4
+    },
+    {
+      "kind": "request",
+      "url": "https://cds.taboola.com/?uid=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ptf=V2luZG93cw==&ptfv=MTAuMA==&ufv=MTYwLjAuODE5NS4xOQ==&bnd=Tm90KUE7QnJhbmQ=&bndv=OTk=&bnd=Q2hyb21pdW0=&bndv=MTYw&mbl=ZmFsc2U=&dc=il",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://trc.taboola.com/sg/google-authorized-buyers/1/um?gdpr=0&gdpr_consent=&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&google_gid=CAESEECpDaqcftHD2oOufeZC-KU&google_cver=1",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/a0ddb9f1a1f2a028.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 17948
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/3b4882cd2c20538d.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 37086
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/590358334c9d4b71.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 938
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/86166f5f0398131a.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 43072
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/c5e7801de98a3325.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 19727
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/d175f575503a18de.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 6442
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/339361d970cd4180.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 8211
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/css/f7d85424536c6535.css",
+      "status": 200,
+      "contentType": "text/css; charset=UTF-8",
+      "bytes": 35244
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/3831-6b98d72a2270aa89.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 21840
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/2813-2e219fb647af9178.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 16056
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/4533-246e4d8041f2f741.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 64442
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/5022-3ef49d2241c7b443.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 41203
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8182-f801d38dded4b042.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 9167
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/1323-cc45b88f7cf23974.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 11788
+    },
+    {
+      "kind": "response",
+      "url": "https://track.adform.net/Serving/TrackPoint/?CC=1&pm=3843639&ADFdivider=%7C&ord=303086909779&ADFtpmode=2&loc=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&Set1=tr-TR%7Ctr-TR%7C1440x1000%7C24",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 833
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/9263-26ae995d8991b199.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 68556
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/7755-05006a17bff075c7.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 13742
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/index-c57cddd4db2a891f.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 92434
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/uye-ol-26fc6320625d5335.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 1389
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8922-b75f321608ea9b9d.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 9872
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/4882-a7e1961ca5b42e8e.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 96947
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/6313-3003030742b60800.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 22237
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-skor/%5BsportName%5D-d8258e8e5036979a.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 67734
+    },
+    {
+      "kind": "response",
+      "url": "https://a.clarity.ms/collect",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/populer-bahisler/%5BsportName%5D-e364566a10b80ed0.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 41635
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yazar-yorumlari-8c044d5bb9705944.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 32940
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/canli-izle/%5B%5B...sportName%5D%5D-5a9c4fec093caeb0.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 41042
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/hazir-kuponlar-6d68df833c65bdd3.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 57653
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/lig-analiz-7424ddc7af1548ae.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 15029
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/imatch/plf?name=plff",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://ad.360yield.com/match?publisher_dsp_id=42&external_user_id=688075182447142915&Expiration=1798325384",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://ad.yieldlab.net/m?dt_id=4879&ext_id=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://token.rubiconproject.com/token?pid=5232&puid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://ih.adscale.de/adscale-ih/tpui?tpid=42&tpuid=688075182447142915&cburl=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d9%26uid%3D__ADSCALE_USER_ID__",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://rtb-csync.smartadserver.com/redir/?partnerid=22&partneruserid=688075182447142915&redirurl=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d10%26cid%3DSMART_USER_ID",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://user-sync.fwmrm.net/ad/u?mode=user-register&dspid=55&dspuid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://x.bidswitch.net/sync?dsp_id=70&user_id=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://dsum-sec.casalemedia.com/rum?cm_dsp_id=111&external_user_id=688075182447142915&expiration=1798325384",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://uipglob.semasio.net/adform/1/info?sType=sync&sExtCookieId=688075182447142915&sInitiator=external",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://ps.eyeota.net/match?uid=688075182447142915&bid=9gdtmu1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://loadm.exelator.com/load/?p=204&g=710&j=0&buid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://idsync.rlcdn.com/398366.gif?partner_uid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sync.crwdcntrl.net/qmap?c=6466&tp=ADFM&tpid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://eu-u.openx.net/w/1.0/sd?id=537113484&val=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cm.adsafety.net/?_cmsrc=adformx&idt=100&did=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=1024&google_cm&google_ula=1641347&party=1&google_hm=Njg4MDc1MTgyNDQ3MTQyOTE1&process_consent=T",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://secure.adnxs.com/getuid?https://c1.adform.net/serving/cookie/match?party=3&id=$UID&redirect=1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://simage2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTI4NzUmdGw9NDMyMDA=&piggybackCookie=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/imatch/plf?name=plfm",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://pdw-adf.userreport.com/cs",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://a.audrte.com/a?adform_uid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://dpm.demdex.net/ibs:dpid=1586&dpuuid=688075182447142915&redir=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1007%26cid%3D%24%7BDD_UUID%7D%26noredirect%3D1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://aa.agkn.com/adscores/g.pixel?sid=9212269628&_puid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://dsp.adfarm1.adition.com/cookie/?redirect=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%2F%3Fparty%3D1049%26cid%3D%25%25COOKIE%25%25",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://pm.w55c.net/ping_match.gif?st=adform&rurl=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1084%26cid%3D_wfivefivec_",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=71ei9rr&ttd_tpi=1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://id5-sync.com/s/10/0.gif?puid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://redirect.frontend.weborama.fr/redirect/standard?url=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%2F%3Fparty%3D1145%26cid%3D%7BWEBO_CID%7D",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://sync.teads.tv/um?eid=119&uid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://s.ad.smaato.net/c/?dspInit=1067&dspCookie=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://match.contentexchange.me/adform/688075182447142915?redirect_url=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1219",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://cookie-matching.mediarithmics.com/v1/set_user_agent_id_mapping?dom_token=adform25&identifier=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://pixel.onaudience.com/?mapped=688075182447142915&partner=68",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://eb2.3lift.com/xuid?mid=7354&xuid=688075182447142915&dongle=AD20",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://pixel.onaudience.com/?partner=290&mapped=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://onetag-sys.com/match/?int_id=220&uid=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/imatch/plf?name=plfl",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/%5BsportName%5D-bb4e662874bef6e1.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 775397
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/2463-985aa8e2b1a0b698.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 17618
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8063-63fb3b41b2f3eab1.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 11701
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/spor-toto-047fa882c5c98042.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 77985
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/yardim-dea4c758d9cd128a.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 14925
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/8919-96d05a7aa3c43f17.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 445243
+    },
+    {
+      "kind": "response",
+      "url": "https://server.seadform.net/serving/cookie/sync/?uid=688075182447142915&stamp=ZmLXvW8B8yEDvP-67D9Y4w2",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/5130-746986f17267d032.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 25720
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/kupon-takip-71ee17378b72f685.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 40801
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/imatch/plf?name=plff",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://s.iddaa.com/_next/static/chunks/pages/program/canli-ed6d978267ae6ddd.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=UTF-8",
+      "bytes": 756434
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/imatch/plf?name=plfm",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/imatch/plf?name=plfl",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/imatch/pixels?bt=0&uid=688075182447142915&agencyId=5784&advertiserId=2225726&src=tp&rnd=953734",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 4115
+    },
+    {
+      "kind": "response",
+      "url": "https://dsum-sec.casalemedia.com/rum?cm_dsp_id=111&external_user_id=688075182447142915&expiration=1798325384",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://dsum-sec.casalemedia.com/rum?cm_dsp_id=111&external_user_id=688075182447142915&expiration=1798325384&C=1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://ps.eyeota.net/match?uid=688075182447142915&bid=9gdtmu1",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://ps.eyeota.net/match/bounce/?uid=688075182447142915&bid=9gdtmu1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://rtb-csync.smartadserver.com/redir/?partnerid=22&partneruserid=688075182447142915&redirurl=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d10%26cid%3DSMART_USER_ID",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/serving/cookie/match?party=10&cid=4390411945677945097",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://ad.yieldlab.net/m?dt_id=4879&ext_id=688075182447142915",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://ih.adscale.de/adscale-ih/tpui?tpid=42&tpuid=688075182447142915&cburl=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d9%26uid%3D__ADSCALE_USER_ID__",
+      "status": 200,
+      "contentType": "text/plain; charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://user-sync.fwmrm.net/ad/u?mode=user-register&dspid=55&dspuid=688075182447142915",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://dsum-sec.casalemedia.com/rum?cm_dsp_id=111&external_user_id=688075182447142915&expiration=1798325384&C=1",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://ps.eyeota.net/match/bounce/?uid=688075182447142915&bid=9gdtmu1",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 70
+    },
+    {
+      "kind": "response",
+      "url": "https://uipglob.semasio.net/adform/1/info?sType=sync&sExtCookieId=688075182447142915&sInitiator=external",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://uipglob.semasio.net/adform/1/info2?sType=sync&sExtCookieId=688075182447142915&sInitiator=external",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://cds.taboola.com/?uid=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ptf=V2luZG93cw==&ptfv=MTAuMA==&ufv=MTYwLjAuODE5NS4xOQ==&bnd=Tm90KUE7QnJhbmQ=&bndv=OTk=&bnd=Q2hyb21pdW0=&bndv=MTYw&mbl=ZmFsc2U=&dc=il",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/serving/cookie/match?party=10&cid=4390411945677945097",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://token.rubiconproject.com/token?pid=5232&puid=688075182447142915",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://x.bidswitch.net/sync?dsp_id=70&user_id=688075182447142915",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://x.bidswitch.net/ul_cb/sync?dsp_id=70&user_id=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://uipglob.semasio.net/adform/1/info2?sType=sync&sExtCookieId=688075182447142915&sInitiator=external",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://se.semasio.net/sync/1/16266044?sExtCookieId=688075182447142915&gdpr=&sInitiator=external",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://x.bidswitch.net/ul_cb/sync?dsp_id=70&user_id=688075182447142915",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://t.visx.net/sync?tp_id=1&tp_uid=95bb35fc-e1d1-41d5-a758-83522b648882&gdpr_applies=&gdpr_consent=&ssp_custom_data=&gdpr_pd=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=1024&google_cm&google_ula=1641347&party=1&google_hm=Njg4MDc1MTgyNDQ3MTQyOTE1&process_consent=T",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 334
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/serving/cookie/match/?party=1&google_gid=CAESEDv7JjVoZNzGcDBf0SyIzIk&google_cver=1&google_ula=1641347,0",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://cm.adsafety.net/?_cmsrc=adformx&idt=100&did=688075182447142915",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://eu-u.openx.net/w/1.0/sd?id=537113484&val=688075182447142915",
+      "status": 302,
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://eu-u.openx.net/w/1.0/sd?cc=1&id=537113484&val=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/serving/cookie/match/?party=1&google_gid=CAESEDv7JjVoZNzGcDBf0SyIzIk&google_cver=1&google_ula=1641347,0",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://secure.adnxs.com/getuid?https://c1.adform.net/serving/cookie/match?party=3&id=$UID&redirect=1",
+      "status": 307,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://secure.adnxs.com/bounce?%2Fgetuid%3Fhttps%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%3Fparty%3D3%26id%3D%24UID%26redirect%3D1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://idsync.rlcdn.com/398366.gif?partner_uid=688075182447142915",
+      "status": 307,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://idsync.rlcdn.com/1000.gif?memo=CJ6oGBIdChkIARCUdRoSNjg4MDc1MTgyNDQ3MTQyOTE1EAAaDQiIn_fYBhIFCOgHEABCAEoA",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://se.semasio.net/sync/1/16266044?sExtCookieId=688075182447142915&gdpr=&sInitiator=external",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://sync.crwdcntrl.net/qmap?c=12526&lac=y&d=https%3A%2f%2fse.semasio.net%2fsync%2f1%2f8672504%3FsExtCookieId%3D$%7Bprofile_id%7D%26gdpr%3D$%7Bgdpr%7D$%7Bdaisybit%3A%26gdpr_consent%3D%7D%26sInitiator%3Dinternal&gdpr=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://secure.adnxs.com/bounce?%2Fgetuid%3Fhttps%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%3Fparty%3D3%26id%3D%24UID%26redirect%3D1",
+      "status": 302,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/serving/cookie/match?party=3&id=442731596056206579&redirect=1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://eu-u.openx.net/w/1.0/sd?cc=1&id=537113484&val=688075182447142915",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://t.visx.net/sync?tp_id=1&tp_uid=95bb35fc-e1d1-41d5-a758-83522b648882&gdpr_applies=&gdpr_consent=&ssp_custom_data=&gdpr_pd=",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/serving/cookie/match?party=3&id=442731596056206579&redirect=1",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://secure.adnxs.com/setuid?entity=91&code=688075182447142915",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://pdw-adf.userreport.com/cs",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://ad.360yield.com/match?publisher_dsp_id=42&external_user_id=688075182447142915&Expiration=1798325384",
+      "status": 302,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://ad.360yield.com/ul_cb/match?publisher_dsp_id=42&external_user_id=688075182447142915&Expiration=1798325384",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://secure.adnxs.com/setuid?entity=91&code=688075182447142915",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://loadm.exelator.com/load/?p=204&g=710&j=0&buid=688075182447142915",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://idsync.rlcdn.com/1000.gif?memo=CJ6oGBIdChkIARCUdRoSNjg4MDc1MTgyNDQ3MTQyOTE1EAAaDQiIn_fYBhIFCOgHEABCAEoA",
+      "status": 307,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=1937051bf63afd21cf573a2f7c6ceaf86dbb129951e10c47acb9ccba6d68788b791426b5417dce21&_=2",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://a.audrte.com/a?adform_uid=688075182447142915",
+      "status": 302,
+      "contentType": "text/html",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=ar101281&google_hm=bXhsMGM2YnEtTDlOY1BqVnBUSjF6ZEptMmI1N29wdy1hZA%3D%3D&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fa.audrte.com%2Fddp%3Fred%3DeyJ1IjoiaHR0cHM6Ly9hLmF1ZHJ0ZS5jb206NDQzL3AiLCJkIjpbeyJuYW1lIjoiYXplcmlvbiJ9XX0%253D%26aruid%3Dmxl0c6bq-L9NcPjVpTJ1zdJm2b57opw-ad",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://dpm.demdex.net/ibs:dpid=1586&dpuuid=688075182447142915&redir=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1007%26cid%3D%24%7BDD_UUID%7D%26noredirect%3D1",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=1586&dpuuid=688075182447142915&redir=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1007%26cid%3D%24%7BDD_UUID%7D%26noredirect%3D1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://dsp.adfarm1.adition.com/cookie/?redirect=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%2F%3Fparty%3D1049%26cid%3D%25%25COOKIE%25%25",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=ar101281&google_hm=bXhsMGM2YnEtTDlOY1BqVnBUSjF6ZEptMmI1N29wdy1hZA%3D%3D&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fa.audrte.com%2Fddp%3Fred%3DeyJ1IjoiaHR0cHM6Ly9hLmF1ZHJ0ZS5jb206NDQzL3AiLCJkIjpbeyJuYW1lIjoiYXplcmlvbiJ9XX0%253D%26aruid%3Dmxl0c6bq-L9NcPjVpTJ1zdJm2b57opw-ad",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 382
+    },
+    {
+      "kind": "request",
+      "url": "https://a.audrte.com/ddp?red=eyJ1IjoiaHR0cHM6Ly9hLmF1ZHJ0ZS5jb206NDQzL3AiLCJkIjpbeyJuYW1lIjoiYXplcmlvbiJ9XX0%3D&aruid=mxl0c6bq-L9NcPjVpTJ1zdJm2b57opw-ad&gdpr=0&gdpr_consent=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://ad.360yield.com/ul_cb/match?publisher_dsp_id=42&external_user_id=688075182447142915&Expiration=1798325384",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://sync.crwdcntrl.net/qmap?c=6466&tp=ADFM&tpid=688075182447142915",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://sync.crwdcntrl.net/qmap?c=6466&tp=ADFM&tpid=688075182447142915&ct=y",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://sync.crwdcntrl.net/qmap?c=12526&lac=y&d=https%3A%2f%2fse.semasio.net%2fsync%2f1%2f8672504%3FsExtCookieId%3D$%7Bprofile_id%7D%26gdpr%3D$%7Bgdpr%7D$%7Bdaisybit%3A%26gdpr_consent%3D%7D%26sInitiator%3Dinternal&gdpr=",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://sync.crwdcntrl.net/qmap?c=12526&lac=y&d=https%3A%2f%2fse.semasio.net%2fsync%2f1%2f8672504%3FsExtCookieId%3D$%7Bprofile_id%7D%26gdpr%3D$%7Bgdpr%7D$%7Bdaisybit%3A%26gdpr_consent%3D%7D%26sInitiator%3Dinternal&gdpr=&ct=y",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=1586&dpuuid=688075182447142915&redir=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1007%26cid%3D%24%7BDD_UUID%7D%26noredirect%3D1",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/serving/cookie/match?party=1007&cid=62914866199873030082740768920620283856&noredirect=1",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://pm.w55c.net/ping_match.gif?st=adform&rurl=https%3a%2f%2fc1.adform.net%2fserving%2fcookie%2fmatch%3fparty%3d1084%26cid%3D_wfivefivec_",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://pm.w55c.net/ping_match.gif?scc=1&st=adform&rurl=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%3Fparty%3D1084%26cid%3D_wfivefivec_",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://a.audrte.com/ddp?red=eyJ1IjoiaHR0cHM6Ly9hLmF1ZHJ0ZS5jb206NDQzL3AiLCJkIjpbeyJuYW1lIjoiYXplcmlvbiJ9XX0%3D&aruid=mxl0c6bq-L9NcPjVpTJ1zdJm2b57opw-ad&gdpr=0&gdpr_consent=",
+      "status": 302,
+      "contentType": "text/html",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://ad.360yield.com/ux?publisher_id=all&publisher_dmp_id=16&gdpr=0&gdpr_consent=&r=https%3A%2F%2Fa.audrte.com%2Fmatch%3Fuid%3D{PUB_USER_ID}%26p%3D560038091",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/serving/cookie/match?party=1007&cid=62914866199873030082740768920620283856&noredirect=1",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://pm.w55c.net/ping_match.gif?scc=1&st=adform&rurl=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%3Fparty%3D1084%26cid%3D_wfivefivec_",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/serving/cookie/match?party=1084&cid=qvYGfn9h1XCvUt5",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=1937051bf63afd21cf573a2f7c6ceaf86dbb129951e10c47acb9ccba6d68788b791426b5417dce21&_=2",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 42
+    },
+    {
+      "kind": "response",
+      "url": "https://simage2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTI4NzUmdGw9NDMyMDA=&piggybackCookie=688075182447142915",
+      "status": 200,
+      "contentType": "image/gif; charset=utf-8",
+      "bytes": 42
+    },
+    {
+      "kind": "response",
+      "url": "https://id5-sync.com/s/10/0.gif?puid=688075182447142915",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://id5-sync.com/c/10/10/2/1.gif?puid=688075182447142915&gdpr=0&gdpr_consent=&us_privacy=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=71ei9rr&ttd_tpi=1",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 70
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/serving/cookie/match?party=1084&cid=qvYGfn9h1XCvUt5",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://id5-sync.com/c/10/10/2/1.gif?puid=688075182447142915&gdpr=0&gdpr_consent=&us_privacy=",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://uipglob.semasio.net/id5/1/get?gdpr=0&gdpr_consent=&_url=https%3A%2F%2Fid5-sync.com%2Fc%2F10%2F112%2F1%2F2.gif%3Fpuid%3D%24%7BUIPID%7D%26gdpr%3D0%26gdpr_consent%3D",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://sync.crwdcntrl.net/qmap?c=12526&lac=y&d=https%3A%2f%2fse.semasio.net%2fsync%2f1%2f8672504%3FsExtCookieId%3D$%7Bprofile_id%7D%26gdpr%3D$%7Bgdpr%7D$%7Bdaisybit%3A%26gdpr_consent%3D%7D%26sInitiator%3Dinternal&gdpr=&ct=y",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://se.semasio.net/sync/1/8672504?sExtCookieId=f5acf71041bfd4a20aa53b94c2a0badc&gdpr=0&sInitiator=internal",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://sync.crwdcntrl.net/qmap?c=6466&tp=ADFM&tpid=688075182447142915&ct=y",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 49
+    },
+    {
+      "kind": "response",
+      "url": "https://uipglob.semasio.net/id5/1/get?gdpr=0&gdpr_consent=&_url=https%3A%2F%2Fid5-sync.com%2Fc%2F10%2F112%2F1%2F2.gif%3Fpuid%3D%24%7BUIPID%7D%26gdpr%3D0%26gdpr_consent%3D",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://id5-sync.com/c/10/112/1/2.gif?puid=3684F9D487823E9C&gdpr=0&gdpr_consent=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://ad.360yield.com/ux?publisher_id=all&publisher_dmp_id=16&gdpr=0&gdpr_consent=&r=https%3A%2F%2Fa.audrte.com%2Fmatch%3Fuid%3D{PUB_USER_ID}%26p%3D560038091",
+      "status": 302,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://a.audrte.com/match?uid=8f87ca97-9c73-4271-8596-352a216d8cf6&p=560038091",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://sync.teads.tv/um?eid=119&uid=688075182447142915",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 23
+    },
+    {
+      "kind": "response",
+      "url": "https://se.semasio.net/sync/1/8672504?sExtCookieId=f5acf71041bfd4a20aa53b94c2a0badc&gdpr=0&sInitiator=internal",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://id5-sync.com/c/10/112/1/2.gif?puid=3684F9D487823E9C&gdpr=0&gdpr_consent=",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://x.bidswitch.net/check_uuid/https%3A%2F%2Fid5-sync.com%2Fc%2F10%2F104%2F0%2F3.gif%3Fpuid%3D%24%7BBSW_UUID%7D%26gdpr%3D0%26gdpr_consent%3D?gdpr=0&gdpr_consent=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://a.clarity.ms/collect",
+      "method": "POST",
+      "resourceType": "xhr",
+      "postData": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\n���j�0\u0010D�eσ���6�E�:il׉C�`h�\u00177\u0014z/\u00033�0��I'�\u0013q\u0013�C$(T\u0018b�@�Nc���\u0011h\u0018ݼ�ܭS!\b�G4�z{��v۶f:\u001eKi�������^.�P��Ծ>�˺P\u0006\u0015�SR��!\u0010�\u0001\u001dK|6af����,���$�\u0002\u0004N��\u0011\u001f\"oa2�p�/6�����(��\u0019��\f\u0007Q�Y�\u0010 �\u001dӞ/�3\u0018���u�~G>D\u0006眿�\u0001\u000e��\u001bW\u0001\u0000\u0000"
+    },
+    {
+      "kind": "response",
+      "url": "https://redirect.frontend.weborama.fr/redirect/standard?url=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%2F%3Fparty%3D1145%26cid%3D%7BWEBO_CID%7D",
+      "status": 307,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://redirect.frontend.weborama.fr/redirect/standard?url=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%2F%3Fparty%3D1145%26cid%3D%7BWEBO_CID%7D&bounce=1&random=3651239644",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://a.audrte.com/match?uid=8f87ca97-9c73-4271-8596-352a216d8cf6&p=560038091",
+      "status": 302,
+      "contentType": "text/html",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://a.audrte.com/p",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://cookie-matching.mediarithmics.com/v1/set_user_agent_id_mapping?dom_token=adform25&identifier=688075182447142915",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 70
+    },
+    {
+      "kind": "response",
+      "url": "https://x.bidswitch.net/check_uuid/https%3A%2F%2Fid5-sync.com%2Fc%2F10%2F104%2F0%2F3.gif%3Fpuid%3D%24%7BBSW_UUID%7D%26gdpr%3D0%26gdpr_consent%3D?gdpr=0&gdpr_consent=",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://id5-sync.com/c/10/104/0/3.gif?puid=95bb35fc-e1d1-41d5-a758-83522b648882&gdpr=0&gdpr_consent=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://s.ad.smaato.net/c/?dspInit=1067&dspCookie=688075182447142915",
+      "status": 302,
+      "contentType": "",
+      "bytes": 5
+    },
+    {
+      "kind": "request",
+      "url": "https://rtb-csync.smartadserver.com/redir/?partnerid=133&partneruserid=5e018cc486&gdpr=0&gdpr_consent=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://pixel.onaudience.com/?mapped=688075182447142915&partner=68",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=xksw9la&ttd_tpi=1&gdpr=0",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://redirect.frontend.weborama.fr/redirect/standard?url=https%3A%2F%2Fc1.adform.net%2Fserving%2Fcookie%2Fmatch%2F%3Fparty%3D1145%26cid%3D%7BWEBO_CID%7D&bounce=1&random=3651239644",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c1.adform.net/serving/cookie/match/?party=1145&cid=0WLDl2zrMuipGWeMzEzyCe",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://id5-sync.com/c/10/104/0/3.gif?puid=95bb35fc-e1d1-41d5-a758-83522b648882&gdpr=0&gdpr_consent=",
+      "status": 200,
+      "contentType": "image/gif;charset=UTF-8",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://rtb-csync.smartadserver.com/redir/?partnerid=133&partneruserid=5e018cc486&gdpr=0&gdpr_consent=",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://a.audrte.com/p",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 68
+    },
+    {
+      "kind": "response",
+      "url": "https://eb2.3lift.com/xuid?mid=7354&xuid=688075182447142915&dongle=AD20",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://eb2.3lift.com/xuid?ld=1&mid=7354&xuid=688075182447142915&dongle=AD20&gdpr=0&cmp_cs=&us_privacy=",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://a.clarity.ms/collect",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://pixel.onaudience.com/?partner=290&mapped=688075182447142915",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://zd.rqtrk.eu/?zdid=1332&zcluid=35615fae812244cb",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=xksw9la&ttd_tpi=1&gdpr=0",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 70
+    },
+    {
+      "kind": "response",
+      "url": "https://c1.adform.net/serving/cookie/match/?party=1145&cid=0WLDl2zrMuipGWeMzEzyCe",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://eb2.3lift.com/xuid?ld=1&mid=7354&xuid=688075182447142915&dongle=AD20&gdpr=0&cmp_cs=&us_privacy=",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 37
+    },
+    {
+      "kind": "response",
+      "url": "https://onetag-sys.com/match/?int_id=220&uid=688075182447142915",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://zd.rqtrk.eu/?zdid=1332&zcluid=35615fae812244cb",
+      "status": 302,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 280
+    },
+    {
+      "kind": "request",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=zeotap_ddp&google_cm&zpartnerid=1&env=mWeb&eventType=map&id_mid_4=062c4cf7-9e6e-4bf3-55af-9918e1eeef65&reqId=e605c4db-0ba9-4118-7674-bec0ddb21df1&zcluid=35615fae812244cb&zdid=1332",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://aa.agkn.com/adscores/g.pixel?sid=9212269628&_puid=688075182447142915",
+      "status": 200,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=zeotap_ddp&google_cm&zpartnerid=1&env=mWeb&eventType=map&id_mid_4=062c4cf7-9e6e-4bf3-55af-9918e1eeef65&reqId=e605c4db-0ba9-4118-7674-bec0ddb21df1&zcluid=35615fae812244cb&zdid=1332",
+      "status": 302,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 463
+    },
+    {
+      "kind": "request",
+      "url": "https://zm.rqtrk.eu/mw?google_gid=CAESEKne3s_MjM8alZDdbC0lDU8&google_cver=1&zpartnerid=1&env=mWeb&eventType=map&id_mid_4=062c4cf7-9e6e-4bf3-55af-9918e1eeef65&reqId=e605c4db-0ba9-4118-7674-bec0ddb21df1&zcluid=35615fae812244cb&zdid=1332",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://zm.rqtrk.eu/mw?google_gid=CAESEKne3s_MjM8alZDdbC0lDU8&google_cver=1&zpartnerid=1&env=mWeb&eventType=map&id_mid_4=062c4cf7-9e6e-4bf3-55af-9918e1eeef65&reqId=e605c4db-0ba9-4118-7674-bec0ddb21df1&zcluid=35615fae812244cb&zdid=1332",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 95
+    },
+    {
+      "kind": "request",
+      "url": "https://c.clarity.ms/c.gif",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com/recaptcha/api.js?render=6LfcYZ8jAAAAAJFpjlMza0x-VctWWmZ284_bDOxL",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__tr.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com/recaptcha/api.js?render=6LfcYZ8jAAAAAJFpjlMza0x-VctWWmZ284_bDOxL",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 1582
+    },
+    {
+      "kind": "response",
+      "url": "https://c.clarity.ms/c.gif",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7FE0BAF62A9C4C829F402E9712359594&RedC=c.clarity.ms&MXFR=2FE09C9F96A4619D397884B292A46F1A",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=7FE0BAF62A9C4C829F402E9712359594&RedC=c.clarity.ms&MXFR=2FE09C9F96A4619D397884B292A46F1A",
+      "status": 302,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=7FE0BAF62A9C4C829F402E9712359594&MUID=090044148DEB67363C5F5C398C7266DC",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=7FE0BAF62A9C4C829F402E9712359594&MUID=090044148DEB67363C5F5C398C7266DC",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 42
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfcYZ8jAAAAAJFpjlMza0x-VctWWmZ284_bDOxL&co=aHR0cHM6Ly93d3cuaWRkYWEuY29tOjQ0Mw..&hl=tr&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=9ap9dwtmwdmc",
+      "method": "GET",
+      "resourceType": "document",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__tr.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 876841
+    },
+    {
+      "kind": "request",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
+      "method": "GET",
+      "resourceType": "stylesheet",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__tr.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfcYZ8jAAAAAJFpjlMza0x-VctWWmZ284_bDOxL&co=aHR0cHM6Ly93d3cuaWRkYWEuY29tOjQ0Mw..&hl=tr&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=9ap9dwtmwdmc",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 54925
+    },
+    {
+      "kind": "response",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
+      "status": 200,
+      "contentType": "text/css",
+      "bytes": 75062
+    },
+    {
+      "kind": "response",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__tr.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 876841
+    },
+    {
+      "kind": "request",
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=tr&v=iIMlVqyIGPIhVKfa-y7tyNNN",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "method": "GET",
+      "resourceType": "font",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 2228
+    },
+    {
+      "kind": "request",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__tr.js",
+      "method": "GET",
+      "resourceType": "other",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://pcdn.dengage.com/p/push/590/941b395f-491d-9140-ee6e-1b350474f67d/custom-push-prompt/AF.html.js",
+      "method": "GET",
+      "resourceType": "script",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://push.dengage.com/api/web/subscription",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"udid\":\"2c98e0f2-671b-482e-a507-72f1ccf23e5a\",\"contactKey\":\"\",\"permission\":true,\"trackingPermission\":true,\"country\":\"\",\"timezone\":\"GMT+03:00\",\"langugage\":\"tr\",\"referrer\":\"\",\"advertisingId\":\"\",\"carrierId\":null,\"token\":\"\",\"tokenType\":\"\",\"webSubscription\":\"null\",\"integrationKey\":\"q6_s_l_AWan_s_l_zlW4SP5nkPvaaOdpUPC7Wycz_s_l_AFWM2htWRUbXYk_p_l_CzL_p_l_PvbEkEJD5iFbkk_s_l_haFOanGdmwbbN6Iqdjfm7hAZ_p_l_4oyI3EwGcaB5I3eMcFY_p_l_I_p_l_iptiMOHcRX22d4\",\"appVersion\":null,\"sdkVersion\":\"2.0.0\"}"
+    },
+    {
+      "kind": "request",
+      "url": "https://event.dengage.com/api/web/event",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": "{\"accountId\":\"ab1914b6-3963-cbed-8c3f-68e5401f5a0e\",\"eventTable\":\"session_info\",\"key\":\"2c98e0f2-671b-482e-a507-72f1ccf23e5a\",\"eventDetails\":{\"session_id\":\"21f5229d-373c-431e-a93d-3aec69e81bf0\",\"utm_source\":null,\"utm_medium\":null,\"utm_campaign\":null,\"utm_content\":null,\"utm_term\":null,\"gclid\":null,\"channel\":null,\"send_id\":null,\"app_guid\":\"941b395f-491d-9140-ee6e-1b350474f67d\"}}"
+    },
+    {
+      "kind": "response",
+      "url": "https://pcdn.dengage.com/p/push/590/941b395f-491d-9140-ee6e-1b350474f67d/custom-push-prompt/AF.html.js",
+      "status": 200,
+      "contentType": "binary/octet-stream",
+      "bytes": 4723
+    },
+    {
+      "kind": "response",
+      "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "bytes": 40128
+    },
+    {
+      "kind": "response",
+      "url": "https://event.dengage.com/api/web/event",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 43,
+      "jsonKeys": [
+        "accepted",
+        "rejected",
+        "rejections"
+      ],
+      "largeArrays": [],
+      "textStart": "{\"accepted\":1,\"rejected\":0,\"rejections\":[]}"
+    },
+    {
+      "kind": "response",
+      "url": "https://push.dengage.com/api/web/subscription",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 21,
+      "jsonKeys": [
+        "status"
+      ],
+      "largeArrays": [],
+      "textStart": "{\"status\":\"SUCCESS\"}\n"
+    },
+    {
+      "kind": "request",
+      "url": "https://trc-events.taboola.com/2095498/log/3/unip?en=pre_d_eng_tb&tos=4708&scd=0&ssd=1&est=1797115782118&ver=36&isls=true&src=i&invt=4500&msa=8018&rv=1&tim=1797115786826&vi=1797115782088&ri=10151e8832c5ac814acf7aa299822d22&sd=v2_020a2d0d5d3f5d2175ad614ef589d199_9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507_1797115783_1797115783_CNawjgYQivN_GMjHyuOmNCABKAEw2QE4juENQJbmDUjf89kDUP___________wFYAGAAaJaxj_-V0t_PgwFwAYABAIgBAJABAJgBAA&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ref=null&cv=20261206-15-RELEASE&item-url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&it=JS_PIXEL",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=tr&v=iIMlVqyIGPIhVKfa-y7tyNNN",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 102
+    },
+    {
+      "kind": "response",
+      "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__tr.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 876841
+    },
+    {
+      "kind": "request",
+      "url": "https://a.clarity.ms/collect",
+      "method": "POST",
+      "resourceType": "xhr",
+      "postData": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\n�Tˎ� \u0010�\u0017�m�+\u0004ϯD9` \u000e\u0019\u0002\u0016�D�����l2\u001a2��\u0015\u0012��TUW\u0003�\u000b9��G\u0004+�S\b8P%%�-���s��zfnD�̉���<&�\u0011P ��N�.�m���n�[�56�Yr���l���o�k�R@\u0007@\u001a����o\t�\u0011\u00180\u0002��` G�1�t\u0004)�\u0004))m�\u0000\u0002Tq5\u0002���g]\u001d\u0002tb\b�\"j\u0004I��\u001c`O�܂\u0000\nT�-����o�\u0010\u0002ϱSm�k\b�=\u001d`/\u0004a@A�\u001eu�\u0011��}-�Fl]���\u001e�\u0006�S���z��g�\u001f�B��T�P\\���#��h�+�\u001d}\b�\u000b�\t:���/��/)�2��~e\u001dܤX]�/�Ru�\u0006k[�z�~&bR��T|��56\u001c]}�eg��\u000f�c����)��Ḭ�ǔ/\u000f`1�/���~�D��ꋻQЉ��� Fj��\n28'�@'�%b'�rg��m)���[@����\u001bW��\u0016۴N������e1Ò�\u001d�\u0018�\\}�bY��ް�y�X/\u000b\u0002T�y���������@;Vӱ�0=\n��0��Q�)��V��uz���{�ڼ�\u001bb.?��l��\u001f\u000b�o���R\u0004C_6��˸�^�~���w\u0017�\u0019[�rz"
+    },
+    {
+      "kind": "response",
+      "url": "https://trc-events.taboola.com/2095498/log/3/unip?en=pre_d_eng_tb&tos=4708&scd=0&ssd=1&est=1797115782118&ver=36&isls=true&src=i&invt=4500&msa=8018&rv=1&tim=1797115786826&vi=1797115782088&ri=10151e8832c5ac814acf7aa299822d22&sd=v2_020a2d0d5d3f5d2175ad614ef589d199_9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507_1797115783_1797115783_CNawjgYQivN_GMjHyuOmNCABKAEw2QE4juENQJbmDUjf89kDUP___________wFYAGAAaJaxj_-V0t_PgwFwAYABAIgBAJABAJgBAA&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ref=null&cv=20261206-15-RELEASE&item-url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&it=JS_PIXEL",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://a.clarity.ms/collect",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-HTP71TNEPJ&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&_p=1797115778521&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=468573200&_eu=AAAAAGQC&cid=307762013.1797115783&frm=0&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=tr-tr&gaf=2&_s=2&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737&sid=1797115782&sct=1&seg=0&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&dt=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&en=direct_sessions&ep.event_action=&ep.event_label=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&_et=14&tfd=9251",
+      "method": "POST",
+      "resourceType": "fetch",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-HTP71TNEPJ&gtm=45je6c91h1v899484527z8812223841za20gzb812223841zd812223841xf1&_p=1797115778521&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=468573200&_eu=AAAAAGQC&cid=307762013.1797115783&frm=0&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=Not)A%253BBrand%3B99.0.0.0%7CChromium%3B160.0.8195.19&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=tr-tr&gaf=2&_s=2&tag_exp=115938465~115938469~119404696~120213116~120385422~124706729~124706737&sid=1797115782&sct=1&seg=0&dl=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&dt=Canl%C4%B1%20iddaa%20-%20Canl%C4%B1%20Bahis%20Oyna%20%7C%20iddaa.com&en=direct_sessions&ep.event_action=&ep.event_label=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&_et=14&tfd=9251",
+      "status": 204,
+      "contentType": "text/plain",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://trc-events.taboola.com/2095498/log/3/unip?en=pre_d_eng_tb&tos=10223&scd=0&ssd=1&est=1797115782118&ver=36&isls=true&src=i&invt=5500&msa=8018&rv=1&tim=1797115792343&vi=1797115782088&ri=10151e8832c5ac814acf7aa299822d22&sd=v2_020a2d0d5d3f5d2175ad614ef589d199_9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507_1797115783_1797115783_CNawjgYQivN_GMjHyuOmNCABKAEw2QE4juENQJbmDUjf89kDUP___________wFYAGAAaJaxj_-V0t_PgwFwAYABAIgBAJABAJgBAA&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ref=null&cv=20261206-15-RELEASE&item-url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&it=JS_PIXEL",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://t.co/i/adsct?bci=4&cv=68%261&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=2&event_id=d2a9247a-cdd8-4f69-b0a5-20e1480dc037&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=10004&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "request",
+      "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=68%261&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=2&event_id=d2a9247a-cdd8-4f69-b0a5-20e1480dc037&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=10004&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "method": "GET",
+      "resourceType": "image",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://trc-events.taboola.com/2095498/log/3/unip?en=pre_d_eng_tb&tos=10223&scd=0&ssd=1&est=1797115782118&ver=36&isls=true&src=i&invt=5500&msa=8018&rv=1&tim=1797115792343&vi=1797115782088&ri=10151e8832c5ac814acf7aa299822d22&sd=v2_020a2d0d5d3f5d2175ad614ef589d199_9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507_1797115783_1797115783_CNawjgYQivN_GMjHyuOmNCABKAEw2QE4juENQJbmDUjf89kDUP___________wFYAGAAaJaxj_-V0t_PgwFwAYABAIgBAJABAJgBAA&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ref=null&cv=20261206-15-RELEASE&item-url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&it=JS_PIXEL",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "response",
+      "url": "https://t.co/i/adsct?bci=4&cv=68%261&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=2&event_id=d2a9247a-cdd8-4f69-b0a5-20e1480dc037&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=10004&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "status": 200,
+      "contentType": "image/gif;charset=utf-8",
+      "bytes": 43
+    },
+    {
+      "kind": "response",
+      "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=68%261&dv=Europe%2FIstanbul%26tr-TR%26Google%20Inc.%26Win32%26255%261440%261000%268%2624%261440%261000%260%26na%261.0000000149011612&eci=2&event_id=d2a9247a-cdd8-4f69-b0a5-20e1480dc037&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=gtm&p_id=Twitter&p_user_id=0&pl_id=9b735491-8d7d-450f-bc40-047bf96ae97c&tw_ch_fvl=Not)A%3BBrand%2F99.0.0.0%2CChromium%2F160.0.8195.19&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&tw_engaged_ms=10004&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797115782375-624574027&twpid=tw.1797115782375.863137245232769645&txn_id=o77o8&type=javascript&version=2.4.14",
+      "status": 200,
+      "contentType": "image/gif;charset=utf-8",
+      "bytes": 43
+    },
+    {
+      "kind": "request",
+      "url": "https://a.clarity.ms/collect",
+      "method": "POST",
+      "resourceType": "xhr",
+      "postData": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\n��]j�0\u0010���S{W+�'W1&8��\u001f�8�J�Rz�\\\"��I�\u001cZ(}�CY�Y�\u000fvFz��\u00165q\u0011\n\u001f\b\u0016ֲ��`<h�O�mڛ>\u0012h��}�}\u001cw-A�s�6��Ӣ,/�K�뺶-��<M�fj\u000f�=\u000e���V�@\r��E]�5� \u0006\u0012LD\u0015\u0005�\u0004D�4�{j�E蟄���?\u0001�U!N���\f�q�\u0015\u001f�����\b��0�\n����uz19� 2�\u0001�\u0007\u0002�˱�\u000e��9v+�\u001e\u0018Ҡ���fܚ\n�%�;af|�z6����^9�7&B`QS��\u000f�sLOEjW�8�_C�7�0p�P�*\u001beT\bY�Tߠ:���\u00050*�ٸ��a\u0014х<\u0015e�V\u001a\"46M��\tH\u00165�]\u0002\u0000\u0000"
+    },
+    {
+      "kind": "response",
+      "url": "https://a.clarity.ms/collect",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    },
+    {
+      "kind": "request",
+      "url": "https://trc-events.taboola.com/2095498/log/3/unip?en=pre_d_eng_tb&tos=20228&scd=0&ssd=1&est=1797115782118&ver=36&isls=true&src=i&invt=10000&msa=8018&rv=1&tim=1797115802348&vi=1797115782088&ri=10151e8832c5ac814acf7aa299822d22&sd=v2_020a2d0d5d3f5d2175ad614ef589d199_9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507_1797115783_1797115783_CNawjgYQivN_GMjHyuOmNCABKAEw2QE4juENQJbmDUjf89kDUP___________wFYAGAAaJaxj_-V0t_PgwFwAYABAIgBAJABAJgBAA&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ref=null&cv=20261206-15-RELEASE&item-url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&it=JS_PIXEL",
+      "method": "GET",
+      "resourceType": "xhr",
+      "postData": ""
+    },
+    {
+      "kind": "response",
+      "url": "https://trc-events.taboola.com/2095498/log/3/unip?en=pre_d_eng_tb&tos=20228&scd=0&ssd=1&est=1797115782118&ver=36&isls=true&src=i&invt=10000&msa=8018&rv=1&tim=1797115802348&vi=1797115782088&ri=10151e8832c5ac814acf7aa299822d22&sd=v2_020a2d0d5d3f5d2175ad614ef589d199_9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507_1797115783_1797115783_CNawjgYQivN_GMjHyuOmNCABKAEw2QE4juENQJbmDUjf89kDUP___________wFYAGAAaJaxj_-V0t_PgwFwAYABAIgBAJABAJgBAA&ui=9e5fd567-efa6-48ee-92ff-8d2e680b85a3-tuct12175507&ref=null&cv=20261206-15-RELEASE&item-url=https%3A%2F%2Fwww.iddaa.com%2Fprogram%2Fcanli%2Ffutbol&it=JS_PIXEL",
+      "status": 204,
+      "contentType": "",
+      "bytes": 0
+    }
+  ]
+}
