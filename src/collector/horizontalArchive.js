@@ -411,28 +411,17 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
       const previousLive = await client.query(
         `SELECT signature
            FROM match_archive_points
-          WHERE match_id = $1 AND phase = 'live'
+          WHERE match_id = $1
+            AND phase = 'live'
+            AND state->>'confirmedLive' = 'true'
           ORDER BY captured_at DESC, id DESC
           LIMIT 1`,
         [id]
       );
 
-      let previousSignature = previousLive.rows[0]?.signature ?? null;
+      const previousSignature = previousLive.rows[0]?.signature ?? null;
 
-      if (!previousSignature) {
-        const previousPrematch = await client.query(
-          `SELECT signature
-             FROM prematch_odds
-            WHERE match_id = $1
-            ORDER BY captured_at DESC, id DESC
-            LIMIT 1`,
-          [id]
-        );
-
-        previousSignature = previousPrematch.rows[0]?.signature ?? null;
-      }
-
-      // Ãƒâ€Ã‚Â°mzalar birebir karÃƒâ€¦Ã…Â¸Ãƒâ€Ã‚Â±laÃƒâ€¦Ã…Â¸tÃƒâ€Ã‚Â±rÃƒâ€Ã‚Â±lÃƒâ€Ã‚Â±r; JSONB anahtar sÃƒâ€Ã‚Â±rasÃƒâ€Ã‚Â± etkisizdir.
+      // İlk doğrulanmış canlı kaydı, maç önü oranları aynı olsa bile sakla.
       if (previousSignature === oddsSignature) {
         continue;
       }
