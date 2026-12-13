@@ -1,4 +1,4 @@
-﻿import { Router } from "express";
+import { Router } from "express";
 import { pool } from "../db/pool.js";
 import { getCompetitionMap } from "../providers/iddaaCompetitions.js";
 
@@ -145,24 +145,9 @@ router.get("/archive/horizontal", async (req, res, next) => {
     const result = await pool.query(
       `WITH archive_points AS (
          SELECT p.id::text AS point_id, p.match_id, p.captured_at,
-                'prematch'::text AS phase, NULL::integer AS match_minute,
-                NULL::text AS score,
-                jsonb_build_object('odds', p.odds) AS state
-           FROM prematch_odds p
-         UNION ALL
-         SELECT p.id::text AS point_id, p.match_id, p.captured_at,
                 p.phase, p.match_minute, p.score, p.state
            FROM match_archive_points p
           WHERE p.phase = 'live'
-         UNION ALL
-         SELECT 'opening-' || m.id AS point_id, m.id AS match_id,
-                COALESCE(m.prematch_opened_at, m.starts_at, m.created_at) AS captured_at,
-                'prematch'::text AS phase, NULL::integer AS match_minute,
-                NULL::text AS score,
-                jsonb_build_object('odds', m.opening_odds) AS state
-           FROM matches m
-          WHERE m.opening_odds IS NOT NULL
-            AND NOT EXISTS (SELECT 1 FROM prematch_odds p WHERE p.match_id = m.id)
        ),
        latest_matches AS (
          SELECT m.id AS match_id, m.updated_at AS last_updated_at
@@ -181,7 +166,7 @@ router.get("/archive/horizontal", async (req, res, next) => {
                     'pointId', p.point_id, 'capturedAt', p.captured_at,
                     'phase', p.phase, 'minute', p.match_minute,
                     'score', p.score, 'state', p.state
-                  ) ORDER BY p.captured_at, p.phase, p.point_id
+                  ) ORDER BY p.captured_at, p.point_id
                 ) FILTER (WHERE p.point_id IS NOT NULL),
                 '[]'::jsonb
               ) AS timeline
@@ -198,29 +183,17 @@ router.get("/archive/horizontal", async (req, res, next) => {
       ok: true,
       layout: "one-match-per-row; one-timeline-point-per-horizontal-column",
       fixedColumns: ["date", "startTime", "league", "home", "away", "score"],
-      timelineColumns: ["capturedAt", "phase", "liveSequence", "score", "odds", "stats"],
+      timelineColumns: ["liveSequence", "score", "odds", "stats"],
       count: result.rowCount,
       rows: result.rows.map(row => {
         let liveSequence = 0;
-        const prematchOccurrences = new Map();
         const timeline = row.timeline.map(point => {
-          const live = point.phase === "live";
-          if (live) liveSequence += 1;
+          liveSequence += 1;
           const capturedAt = point.capturedAt;
-          const timestamp = new Date(capturedAt).getTime();
-          let columnKey;
-          if (live) {
-            columnKey = "LIVE|" + liveSequence;
-          } else {
-            const occurrence = (prematchOccurrences.get(timestamp) || 0) + 1;
-            prematchOccurrences.set(timestamp, occurrence);
-            columnKey = "PRE|" + timestamp + "|" + occurrence;
-          }
+          const columnKey = "LIVE|" + liveSequence;
           return {
             id: point.pointId, columnKey,
-            header: live ? "DK" + liveSequence : new Date(capturedAt).toLocaleTimeString("tr-TR", {
-              hour: "2-digit", minute: "2-digit", second: "2-digit"
-            }),
+            header: "DK" + liveSequence,
             capturedAt, phase: point.phase,
             liveSequence: live ? liveSequence : null,
             minute: live ? point.minute : null,
