@@ -53,26 +53,24 @@ function archiveCell(point){if(!point)return "";const o=point.odds||{};const s=p
 function archiveFilteredRows(){const q=A.q.toLocaleLowerCase("tr-TR");return A.rows.filter(r=>!q||[r.home,r.away,r.league].some(x=>String(x||"").toLocaleLowerCase("tr-TR").includes(q)))}
 function drawArchive(){const wrap=$("#archiveTableWrap"),rows=archiveFilteredRows();const columns=A.columns;if(!rows.length){wrap.innerHTML='<div class="empty">Ar\u015Fiv kayd\u0131 bulunamad\u0131.</div>';return}let html='<table class="archive-table"><thead><tr><th class="fixed c-date">TAR\u0130H</th><th class="fixed c-time">SAAT</th><th class="fixed c-league">L\u0130G</th><th class="fixed c-home">EV SAH\u0130B\u0130</th><th class="fixed c-away">DEPLASMAN</th><th class="fixed c-score">SKOR</th>'+columns.map(k=>'<th class="time-col" title="'+esc(k)+'">'+esc(archiveTimeLabel(k))+'</th>').join("")+'</tr></thead><tbody>';for(const r of rows){const points=new Map();for(const p of r.timeline||[]){const k=archiveTimeKey(p);if(k)points.set(k,p)}const latestScore=[...(r.timeline||[])].reverse().find(p=>p.score)?.score||"\u2014";html+='<tr><td class="fixed c-date">'+esc(r.date||"\u2014")+'</td><td class="fixed c-time">'+esc(r.startTime||"\u2014")+'</td><td class="fixed c-league" title="'+esc(r.league||"")+'">'+esc(r.league||"\u2014")+'</td><td class="fixed c-home">'+esc(r.home||"\u2014")+'</td><td class="fixed c-away">'+esc(r.away||"\u2014")+'</td><td class="fixed c-score">'+esc(latestScore)+'</td>'+columns.map(k=>{const p=points.get(k);return '<td class="archive-value '+(p?.phase==="live"?"is-live":"")+'" title="'+esc(p?archiveCell(p):"")+'">'+(p?esc(archiveCell(p)):'<span class="blank">\u2014</span>')+'</td>'}).join("")+'</tr>'}html+='</tbody></table>';wrap.innerHTML=html;$("#archiveMeta").textContent=rows.length+" ma\u00E7 \u00B7 "+columns.length+" zaman s\u00FCtunu \u00B7 "+rows.reduce((n,r)=>n+(r.timeline||[]).length,0)+" de\u011Fi\u015Fim noktas\u0131"}
 async function loadArchive(){
-  const requestId=++A.requestId;
+  if(A.loading)return;
   A.loading=true;
   if(!A.rows.length)$("#archiveTableWrap").innerHTML='<div class="loading">Yatay arşiv yükleniyor...</div>';
   try{
     const d=await api("/api/matches/archive/horizontal?limit="+A.limit,45000);
-    if(requestId!==A.requestId)return;
     if(!d||!Array.isArray(d.rows))throw Error("API yanıtında rows dizisi bulunamadı.");
-    A.rows=d.rows.map(r=>({...r,timeline:(r.timeline||[]).filter(p=>p.phase==="live")})).filter(r=>r.timeline.length>0);
+    // Maç satırını yalnızca canlı faz kaydı varsa göster.
+    // Faz ayrımı backend sorgusunda yapılmalı; burada timeline verisini değiştirmiyoruz.
+    A.rows=d.rows.filter(r=>(r.timeline||[]).some(p=>String(p.phase||"").toLowerCase()==="live"));
     const set=new Set();
     for(const r of A.rows)for(const p of r.timeline||[]){const k=archiveTimeKey(p);if(k)set.add(k)}
     A.columns=[...set].sort();
     drawArchive();
   }catch(e){
-    if(requestId!==A.requestId)return;
     $("#archiveTableWrap").innerHTML='<div class="empty">Yatay arşiv yüklenemedi: '+esc(e.message)+'<br><button id="archiveRetry" class="btn">Tekrar dene</button></div>';
     $("#archiveRetry").onclick=()=>loadArchive();
     console.error("[YATAY ARŞİV]",e);
-  }finally{
-    if(requestId===A.requestId)A.loading=false;
-  }
+  }finally{A.loading=false}
 }
 function exportArchiveCsv(){const rows=archiveFilteredRows(),cols=A.columns;const matrix=[["Tarih","Saat","Lig","Ev sahibi","Deplasman","Skor",...cols.map(archiveTimeLabel)]];for(const r of rows){const points=new Map((r.timeline||[]).map(p=>[archiveTimeKey(p),p]));matrix.push([r.date||"",r.startTime||"",r.league||"",r.home||"",r.away||"",[...((r.timeline||[]).slice().reverse())].find(p=>p.score)?.score||"",...cols.map(k=>archiveCell(points.get(k)))])}const csv="\uFEFF"+matrix.map(row=>row.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(";")).join("\r\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="CANLIORANARSIVI_Yatay_Arsiv_"+new Date().toISOString().slice(0,10)+".csv";a.click();URL.revokeObjectURL(url)}
 
