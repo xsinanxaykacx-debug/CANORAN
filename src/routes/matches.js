@@ -96,7 +96,7 @@ router.get("/", async (req, res, next) => {
     const q = typeof req.query.q === "string" ? req.query.q.trim().slice(0, 120) : "";
 
     if (filter === "live") {
-      where.push("status = '1' AND starts_at IS NOT NULL AND starts_at <= NOW() AND live_started_at IS NOT NULL");
+      where.push("status = '1' AND starts_at IS NOT NULL AND starts_at <= NOW() AND NOT EXISTS (SELECT 1 FROM events ended WHERE ended.match_id = matches.id AND ended.event_type = 'match_ended')");
     } else if (filter === "prematch") {
       // Başlamamış maç: sağlayıcı status=0 olmalı, başlama zamanı henüz gelmemiş
       // ve maç için canlı başlangıç kaydı bulunmamalı.
@@ -162,15 +162,12 @@ router.get("/archive/horizontal", async (req, res, next) => {
           WHERE m.status = '1'
             AND m.starts_at IS NOT NULL
             AND m.starts_at <= NOW()
-            AND m.live_started_at IS NOT NULL
-            AND m.live_started_at <= NOW()
             AND NOT EXISTS (
               SELECT 1
                 FROM events ended
                WHERE ended.match_id = m.id
                  AND ended.event_type = 'match_ended'
             )
-            AND m.updated_at >= NOW() - INTERVAL '2 minutes'
           ORDER BY m.updated_at DESC NULLS LAST, m.id
           LIMIT $1
        )
@@ -191,7 +188,6 @@ router.get("/archive/horizontal", async (req, res, next) => {
          FROM latest_matches lm
          JOIN matches m ON m.id = lm.match_id
          LEFT JOIN archive_points p ON p.match_id = lm.match_id
-          AND p.captured_at >= m.live_started_at
         GROUP BY m.id, lm.last_updated_at
         ORDER BY lm.last_updated_at DESC NULLS LAST, m.id`,
       [limit]
