@@ -70,4 +70,19 @@ FROM last_odds l
 WHERE m.id = l.match_id
   AND m.closing_odds IS NULL;
 
+-- Eski canlı maçların ilk canlıya geçiş zamanını aktar.
+WITH first_live AS (
+  SELECT DISTINCT ON (match_id)
+    match_id,
+    captured_at
+  FROM match_archive_points
+  WHERE phase = 'live'
+  ORDER BY match_id, captured_at ASC, id ASC
+)
+UPDATE matches m
+SET live_started_at = f.captured_at
+FROM first_live f
+WHERE m.id = f.match_id
+  AND m.live_started_at IS NULL;
+
 COMMIT;
