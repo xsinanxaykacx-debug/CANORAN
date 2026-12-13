@@ -97,7 +97,7 @@ router.get("/", async (req, res, next) => {
 
     if (filter === "live") where.push("status IN ('1', '2')");
     else if (filter === "prematch") where.push("status = '0'");
-    else where.push("status IN ('0', '1')");
+    else where.push("status IN ('0', '1', '2')");
     if (q) {
       values.push("%" + q.replace(/[\\%_]/g, "\\$&") + "%");
       const p = "$" + values.length;
