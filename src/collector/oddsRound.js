@@ -135,7 +135,7 @@ export async function runOddsRound() {
       const cleanup = await pool.query(
         `UPDATE matches
          SET status = '0'
-         WHERE status = '1'
+         WHERE status IN ('1', '2')
            AND NOT (id = ANY($1::text[]))`,
         [liveMatchIds]
       );
