@@ -341,6 +341,9 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
       }
       }
 
+      // Sağlayıcı status=2 maçları tamamlanmış kabul edilir; prematch'e geri yazılmaz.
+      if (String(match.status) === "2") continue;
+
       if (!live) {
         if (!tracked) continue;
         // MAÃƒÆ’Ã¢â‚¬Â¡ ÃƒÆ’Ã¢â‚¬â€œNÃƒÆ’Ã…â€œ: yalnÃƒâ€Ã‚Â±zca seÃƒÆ’Ã‚Â§ilmiÃƒâ€¦Ã…Â¸ oranlarda gerÃƒÆ’Ã‚Â§ek deÃƒâ€Ã…Â¸iÃƒâ€¦Ã…Â¸iklik.
