@@ -300,7 +300,7 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
       const oddsSignature = JSON.stringify(odds);
       const fullSignature = fullOddsSignature(entry.markets);
 
-      const live = statusIsLive;
+      const live = entry.live === true && statusIsLive;
       const stats = teamStats(eventsById.get(id) || []);
 
       // Ham piyasa geÃƒÆ’Ã‚Â§miÃƒâ€¦Ã…Â¸i korunur: yalnÃƒâ€Ã‚Â±zca tam piyasa deÃƒâ€Ã…Â¸iÃƒâ€¦Ã…Â¸tiÃƒâ€Ã…Â¸inde yazÃƒâ€Ã‚Â±lÃƒâ€Ã‚Â±r.
@@ -440,6 +440,7 @@ export async function saveHorizontalArchivePoints(entries, capturedAt) {
       const minute = parseMinute(match.minute);
 
       const state = {
+        confirmedLive: true,
         odds,
         score: match.score ?? null,
         minute,
