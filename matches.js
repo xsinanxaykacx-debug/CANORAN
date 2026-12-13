@@ -135,20 +135,31 @@ router.get("/archive/horizontal", async (req, res, next) => {
     const limit = boundedInt(req.query.limit, 100, 1, 500);
     if (limit == null) return badQuery(res, "limit");
     const result = await pool.query(
-      `SELECT m.id,COALESCE(m.starts_at,NULLIF(m.raw->>'startsAt','')::timestamptz) AS starts_at,m.competition,m.home,m.away,m.status,
-              COALESCE(jsonb_agg(jsonb_build_object(
+      `WITH latest_live_matches AS (
+         SELECT match_id, MAX(captured_at) AS last_captured_at
+         FROM match_archive_points
+         WHERE phase = 'live'
+         GROUP BY match_id
+         ORDER BY MAX(captured_at) DESC
+         LIMIT $1
+       )
+       SELECT m.id,
+              COALESCE(m.starts_at,NULLIF(m.raw->>'startsAt','')::timestamptz) AS starts_at,
+              m.competition,m.home,m.away,m.status,
+              jsonb_agg(jsonb_build_object(
                 'capturedAt',p.captured_at,
                 'phase',p.phase,
                 'minute',p.match_minute,
                 'score',p.score,
                 'state',p.state
-              ) ORDER BY p.captured_at,p.id) FILTER (WHERE p.id IS NOT NULL),'[]'::jsonb) AS timeline
-         FROM matches m
-         LEFT JOIN match_archive_points p ON p.match_id=m.id
-         GROUP BY m.id
-         HAVING COUNT(p.id)>0
-         ORDER BY MAX(p.captured_at) DESC
-         LIMIT $1`,
+              ) ORDER BY p.captured_at,p.id) AS timeline
+         FROM latest_live_matches lm
+         JOIN matches m ON m.id=lm.match_id
+         JOIN match_archive_points p
+           ON p.match_id=lm.match_id
+          AND p.phase='live'
+         GROUP BY m.id,lm.last_captured_at
+         ORDER BY lm.last_captured_at DESC`,
       [limit]
     );
     const competitionMap = await getCompetitionMap();
