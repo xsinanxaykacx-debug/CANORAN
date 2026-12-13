@@ -1,11 +1,124 @@
-﻿
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e14"><title>CANLIORANARŞİVİ</title><link rel="stylesheet" href="/styles.css"></head><body>
-<header class="topbar"><a class="brand" href="/"><b>C</b><span>CANLIORAN<span>ARŞİVİ</span><small>CANLI FUTBOL VERİ PLATFORMU</small></span></a><div class="top-actions"><i>● API BAĞLI</i><button id="refreshBtn">↻</button></div></header>
-<main class="shell"><section class="hero"><div><label>CANLI VERİ MERKEZİ · POSTGRESQL ARŞİVİ</label><h1>Maçların nabzı.</h1><p>Canlı karşılaşmalar, olay akışı ve oran geçmişi tek ekranda.</p></div><aside><strong id="clock">--:--:--</strong><small>YEREL SAAT</small></aside></section>
-<section class="stats"><article><label>TOPLAM MAÇ</label><strong id="totalMatches">—</strong><small>Arşivde kayıtlı</small></article><article class="live"><label>CANLI MAÇ</label><strong id="liveMatches">—</strong><small>Şu anda devam eden</small></article><article><label>SON 10 DK OLAY</label><strong id="recentEvents">—</strong><small id="eventMatches">— maçta</small></article><article><label>SON 10 DK ORAN</label><strong id="recentOdds">—</strong><small id="oddsMatches">— maçta</small></article></section>
-<section class="toolbar"><nav><button class="tab active" data-filter="live">Canlı maçlar <b id="liveTabCount">0</b></button><button class="tab" data-filter="all">Tüm maçlar</button><button class="tab archive-tab" data-filter="archive">Yatay Arşiv</button></nav><input id="searchInput" type="search" placeholder="Takım veya lig ara..."></section>
-<section class="section-head"><div><h2 id="listTitle">Canlı karşılaşmalar</h2><p id="listMeta">Veriler API üzerinden güncellenir.</p></div><small id="updatedAt">Güncelleniyor...</small></section><section id="matchList"><div class="loading">Maçlar yükleniyor...</div></section><section id="archiveSection" class="hidden"><div class="archive-toolbar"><div><strong id="archiveMeta">Yatay oran geçmişi</strong><small>Her satır bir maç · Her zaman sütunu bir değişim kaydı</small></div><div class="archive-actions"><input id="archiveSearch" type="search" placeholder="Takım veya lig ara..."><select id="archiveLimit"><option value="25">25 maç</option><option value="50" selected>50 maç</option><option value="100">100 maç</option><option value="250">250 maç</option><option value="500">500 maç</option></select><button id="archiveRefresh">↻ Yenile</button><button id="archiveCsv">CSV indir</button></div></div><div id="archiveTableWrap" class="archive-table-wrap"><div class="loading">Yatay arşiv yükleniyor...</div></div></section><footer>CANLIORANARŞİVİ · Salt okunur veri arayüzü <span>Otomatik yenileme: 15 sn</span></footer></main>
-<div id="modal" class="modal hidden"><div class="backdrop" data-close="1"></div><section class="dialog"><header><div><label>MAÇ DETAYI</label><h2 id="modalTitle">—</h2><small id="modalSub"></small></div><button id="closeModal">×</button></header><div class="score"><span id="homeName"></span><strong>—</strong><span id="matchMinute">—</span><strong>—</strong><span id="awayName"></span></div><nav class="detail-tabs"><button class="detail-tab active" data-panel="timelinePanel">Maç olayları</button><button class="detail-tab" data-panel="oddsPanel">Oran geçmişi</button></nav><div id="timelinePanel"><div class="timeline-toolbar"><small id="timelineMeta">Maç olayları</small><label class="timeline-toggle"><input id="showTechnicalEvents" type="checkbox"> Tüm teknik olayları göster</label></div><div id="timelineContent" class="loading">Olaylar yükleniyor...</div></div><div id="oddsPanel" class="hidden"><div id="oddsContent" class="loading">Oran geçmişi yükleniyor...</div></div></section></div><script src="/app.js" defer></script></body></html>
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="CANLIORANARŞİVİ — canlı futbol verileri, maç olayları ve tarihsel oran arşivi.">
+  <title>CANLIORANARŞİVİ · Veri Merkezi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="CANLIORANARŞİVİ ana sayfa">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>CANLIORAN<span>ARŞİVİ</span></strong><small>FOOTBALL DATA INTELLIGENCE</small></span>
+      </a>
+      <div class="topbar-right">
+        <div class="system-state"><span class="state-dot"></span><i>● API BAĞLI</i></div>
+        <div class="topbar-divider"></div>
+        <span class="top-clock" id="clock">--:--:--</span>
+        <button class="icon-button" id="refreshBtn" type="button" aria-label="Verileri yenile" title="Verileri yenile">↻</button>
+      </div>
+    </header>
 
+    <main class="shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> CANLI VERİ MERKEZİ <span class="eyebrow-separator">/</span> POSTGRESQL ARŞİVİ</div>
+          <h1>Oyunun her anı,<br><span>verinin her izi.</span></h1>
+          <p>Canlı karşılaşmaları, maç olaylarını ve oran hareketlerini tek merkezden takip et.</p>
+          <div class="hero-foot"><span class="hero-pulse"></span> VERİ AKIŞI AKTİF <span class="hero-foot-sep">·</span> OTOMATİK SENKRONİZASYON</div>
+        </div>
+        <div class="hero-graphic" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="orbit-core"><span>CO</span><i></i></div>
+          <div class="graphic-tag tag-top">LIVE FEED <b>01</b></div>
+          <div class="graphic-tag tag-bottom">DATA ARCHIVE <b>02</b></div>
+        </div>
+      </section>
 
+      <section class="stats" aria-label="Sistem istatistikleri">
+        <article class="stat-card">
+          <div class="stat-top"><span class="stat-icon">▦</span><span class="stat-label">TOPLAM MAÇ</span><span class="stat-index">01</span></div>
+          <strong id="totalMatches">—</strong><small>Arşivde kayıtlı karşılaşma</small>
+          <div class="stat-track"><span style="width:78%"></span></div>
+        </article>
+        <article class="stat-card stat-live">
+          <div class="stat-top"><span class="stat-icon">◉</span><span class="stat-label">CANLI MAÇ</span><span class="live-indicator">LIVE</span></div>
+          <strong id="liveMatches">—</strong><small>Şu anda devam eden</small>
+          <div class="stat-track"><span style="width:42%"></span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span class="stat-icon">⌁</span><span class="stat-label">SON 10 DK OLAY</span><span class="stat-index">03</span></div>
+          <strong id="recentEvents">—</strong><small id="eventMatches">— maçta</small>
+          <div class="stat-track"><span style="width:56%"></span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span class="stat-icon">↗</span><span class="stat-label">SON 10 DK ORAN</span><span class="stat-index">04</span></div>
+          <strong id="recentOdds">—</strong><small id="oddsMatches">— maçta</small>
+          <div class="stat-track"><span style="width:64%"></span></div>
+        </article>
+      </section>
 
+      <section class="workspace">
+        <div class="workspace-head">
+          <div><div class="eyebrow">VERİ AKIŞI <span class="eyebrow-separator">/</span> MATCH CENTER</div><h2>Karşılaşma merkezi</h2></div>
+          <div class="refresh-meta"><span class="refresh-dot"></span><span id="updatedAt">Güncelleniyor...</span><span class="refresh-cycle">15 SN</span></div>
+        </div>
+        <section class="toolbar">
+          <nav class="view-tabs" aria-label="Maç görünümü">
+            <button class="tab active" data-filter="live" type="button">Canlı maçlar <b id="liveTabCount">0</b></button>
+            <button class="tab" data-filter="all" type="button">Tüm maçlar</button>
+            <button class="tab archive-tab" data-filter="archive" type="button"><span class="tab-archive-icon">▤</span> Yatay Arşiv</button>
+          </nav>
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Takım veya lig ara..." autocomplete="off"><kbd>/</kbd></label>
+        </section>
+
+        <section class="section-head">
+          <div><h3 id="listTitle">Canlı karşılaşmalar</h3><p id="listMeta">Veriler API üzerinden güncellenir.</p></div>
+          <span class="section-counter">MATCH FEED <b>●</b></span>
+        </section>
+        <section id="matchList"><div class="loading"><span class="loader"></span> Maçlar yükleniyor...</div></section>
+
+        <section id="archiveSection" class="hidden">
+          <div class="archive-toolbar">
+            <div class="archive-title"><span class="archive-title-icon">▤</span><div><strong>Yatay oran arşivi</strong><small id="archiveMeta">Her satır bir maç · Her zaman sütunu bir değişim kaydı</small></div></div>
+            <div class="archive-actions">
+              <input id="archiveSearch" type="search" placeholder="Takım veya lig ara..." autocomplete="off">
+              <select id="archiveLimit" aria-label="Gösterilecek maç sayısı"><option value="25">25 maç</option><option value="50" selected>50 maç</option><option value="100">100 maç</option><option value="250">250 maç</option><option value="500">500 maç</option></select>
+              <button id="archiveRefresh" type="button">↻ Yenile</button><button id="archiveCsv" class="button-primary" type="button">↓ CSV indir</button>
+            </div>
+          </div>
+          <div id="archiveTableWrap" class="archive-table-wrap"><div class="loading">Yatay arşiv yükleniyor...</div></div>
+        </section>
+      </section>
+
+      <footer class="footer"><div class="footer-brand"><span class="footer-mark">C</span><span>CANLIORANARŞİVİ <small>FOOTBALL DATA PLATFORM</small></span></div><span class="footer-note">Salt okunur veri arayüzü <i>·</i> Otomatik yenileme: 15 sn</span><span class="footer-version">LOCAL INSTANCE <b>●</b></span></footer>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="backdrop" data-close="1"></div>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="dialog-head">
+        <div><div class="eyebrow">MATCH DETAIL <span class="eyebrow-separator">/</span> MAÇ DETAYI</div><h2 id="modalTitle">—</h2><small id="modalSub"></small></div>
+        <button id="closeModal" class="icon-button close-button" type="button" aria-label="Detayı kapat">×</button>
+      </header>
+      <div class="score">
+        <div class="score-team"><span class="team-marker"></span><b id="homeName"></b></div>
+        <strong class="score-value">—</strong><span id="matchMinute" class="score-minute">—</span><strong class="score-value">—</strong>
+        <div class="score-team away"><b id="awayName"></b><span class="team-marker"></span></div>
+      </div>
+      <nav class="detail-tabs" aria-label="Maç detay sekmeleri"><button class="detail-tab active" data-panel="timelinePanel" type="button">Maç olayları</button><button class="detail-tab" data-panel="oddsPanel" type="button">Oran geçmişi</button></nav>
+      <div id="timelinePanel"><div class="timeline-toolbar"><small id="timelineMeta">Maç olayları</small><label class="timeline-toggle"><input id="showTechnicalEvents" type="checkbox"> Tüm teknik olayları göster</label></div><div id="timelineContent" class="loading">Olaylar yükleniyor...</div></div>
+      <div id="oddsPanel" class="hidden"><div id="oddsContent" class="loading">Oran geçmişi yükleniyor...</div></div>
+    </section>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
