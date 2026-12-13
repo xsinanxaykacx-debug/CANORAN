@@ -155,6 +155,7 @@ router.get("/archive/horizontal", async (req, res, next) => {
            FROM matches m
           WHERE m.status IN ('1', '2')
             AND m.live_started_at IS NOT NULL
+            AND m.updated_at >= NOW() - INTERVAL '2 minutes'
           ORDER BY m.updated_at DESC NULLS LAST, m.id
           LIMIT $1
        )
