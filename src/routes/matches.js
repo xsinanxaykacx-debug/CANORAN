@@ -80,7 +80,7 @@ function normalizeTimelineEvent(row) {
 // GET /api/matches?live=1&q=...&limit=50&offset=0
 router.get("/", async (req, res, next) => {
   try {
-    const limit = boundedInt(req.query.limit, 50, 1, 200);
+    const limit = boundedInt(req.query.limit, 500, 1, 500);
     const offset = boundedInt(req.query.offset, 0, 0, 10000000);
     if (limit == null) return badQuery(res, "limit");
     if (offset == null) return badQuery(res, "offset");
@@ -95,7 +95,7 @@ router.get("/", async (req, res, next) => {
       : (legacyLive ? "live" : "all");
     const q = typeof req.query.q === "string" ? req.query.q.trim().slice(0, 120) : "";
 
-    if (filter === "live") where.push("status IN ('1', '2')");
+    if (filter === "live") where.push("status = '1' AND starts_at <= NOW()");
     else if (filter === "prematch") where.push("status = '0'");
     else where.push("status IN ('0', '1', '2')");
     if (q) {
@@ -139,7 +139,7 @@ router.get("/", async (req, res, next) => {
 // GET /api/matches/archive/horizontal?limit=100
 router.get("/archive/horizontal", async (req, res, next) => {
   try {
-    const limit = boundedInt(req.query.limit, 100, 1, 500);
+    const limit = boundedInt(req.query.limit, 200, 1, 500);
     if (limit == null) return badQuery(res, "limit");
 
     const result = await pool.query(
@@ -153,7 +153,8 @@ router.get("/archive/horizontal", async (req, res, next) => {
        latest_matches AS (
          SELECT m.id AS match_id, m.updated_at AS last_updated_at
            FROM matches m
-          WHERE m.status IN ('1', '2')
+          WHERE m.status = '1'
+            AND m.starts_at <= NOW()
             AND m.live_started_at IS NOT NULL
             AND m.updated_at >= NOW() - INTERVAL '2 minutes'
           ORDER BY m.updated_at DESC NULLS LAST, m.id
@@ -176,6 +177,7 @@ router.get("/archive/horizontal", async (req, res, next) => {
          FROM latest_matches lm
          JOIN matches m ON m.id = lm.match_id
          LEFT JOIN archive_points p ON p.match_id = lm.match_id
+          AND p.captured_at >= m.live_started_at
         GROUP BY m.id, lm.last_updated_at
         ORDER BY lm.last_updated_at DESC NULLS LAST, m.id`,
       [limit]
@@ -324,7 +326,7 @@ statsRouter.get("/", async (_req, res, next) => {
     const [counts, recent, polls] = await Promise.all([
       pool.query(`SELECT
         COUNT(*)::bigint AS matches,
-        COUNT(*) FILTER (WHERE status='1')::bigint AS live_matches,
+        COUNT(*) FILTER (WHERE status='1' AND starts_at <= NOW())::bigint AS live_matches,
         COUNT(*) FILTER (WHERE status='0')::bigint AS pre_match
         FROM matches`),
       pool.query(`SELECT
