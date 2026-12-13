@@ -1,0 +1,11 @@
+import { chromium } from "playwright";
+const browser=await chromium.launch({headless:true});
+const page=await browser.newPage({locale:"tr-TR",timezoneId:"Europe/Istanbul"});
+const seen=new Map();const errors=[];
+page.on("request",req=>{try{const u=new URL(req.url());const key=u.hostname+u.pathname;seen.set(key,(seen.get(key)||0)+1);}catch{}});
+page.on("requestfailed",req=>errors.push({url:(()=>{try{const u=new URL(req.url());return u.hostname+u.pathname}catch{return "invalid"}})(),error:req.failure()?.errorText}));
+const response=await page.goto("https://www.iddaa.com/program/canli/futbol",{waitUntil:"domcontentloaded",timeout:45000});
+await page.waitForTimeout(20000);
+const relevant=[...seen.entries()].filter(([k])=>/sportradar|timeline|match|event|live|statistics/i.test(k)).sort((a,b)=>b[1]-a[1]).slice(0,80);
+console.log(JSON.stringify({status:response?.status(),title:await page.title(),requestCount:[...seen.values()].reduce((a,b)=>a+b,0),relevant,failed:errors.slice(0,20)},null,2));
+await browser.close();

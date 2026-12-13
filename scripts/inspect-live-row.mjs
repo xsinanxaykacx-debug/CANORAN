@@ -1,0 +1,6 @@
+import {chromium} from "playwright";
+const b=await chromium.launch({headless:false,args:["--window-position=-32000,-32000"]});const c=await b.newContext({locale:"tr-TR",timezoneId:"Europe/Istanbul"});const pg=await c.newPage();
+try{await pg.goto("https://www.iddaa.com/program/canli/futbol",{waitUntil:"domcontentloaded",timeout:60000});await pg.waitForSelector('[data-comp="match-group-item"]',{timeout:30000});await pg.waitForTimeout(2000);
+const info=await pg.locator('[data-comp="match-group-item"]').first().evaluate(el=>({html:el.outerHTML.slice(0,12000),links:[...el.querySelectorAll("a")].map(a=>({text:a.innerText,href:a.href,cls:a.className})),buttons:[...el.querySelectorAll("button")].map(a=>({text:a.innerText,cls:a.className})),nodes:[...el.querySelectorAll("[role=button], [onclick]")].map(a=>({tag:a.tagName,text:a.innerText?.slice(0,80),cls:a.className,role:a.getAttribute("role")}))}));
+console.log(JSON.stringify(info,null,2));
+}catch(e){console.error(e.message)}finally{await b.close()}

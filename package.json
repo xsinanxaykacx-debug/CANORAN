@@ -1,0 +1,36 @@
+{
+  "name": "canlioranarsivi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bağımsız canlı futbol oran ve olay arşivi",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "proxy:iddaa": "python scripts/iddaa_proxy.py",
+    "test:proxy": "node scripts/test-iddaa-proxy.js",
+    "token:capture": "node scripts/capture-sportradar-token.js",
+    "token:capture:v2": "node scripts/capture-sportradar-token-v2.js",
+    "db:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-postgres.ps1",
+    "db:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-postgres.ps1",
+    "inspect:export": "node scripts/inspect-export.js",
+    "db:create": "node scripts/create-database.js",
+    "db:schema": "node scripts/apply-schema.js",
+    "db:fk": "node scripts/ensure-foreign-keys.js",
+    "migrate:indexeddb": "node scripts/migrate-from-indexeddb.js",
+    "check": "node --check src/server.js && node --check src/core/saveTimelineEvent.js && node --check scripts/migrate-from-indexeddb.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "pg": "^8.13.1",
+    "pg-query-stream": "^4.17.1",
+    "playwright": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

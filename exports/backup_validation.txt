@@ -1,0 +1,61 @@
+﻿;
+; Archive created at 2026-12-13 04:08:45
+;     dbname: canlioranarsivi
+;     TOC Entries: 50
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 17.11
+;     Dumped by pg_dump version: 17.11
+;
+;
+; Selected TOC Entries:
+;
+220; 1259 16426 TABLE public event_versions canli
+219; 1259 16412 TABLE public events canli
+226; 1259 84559 TABLE public match_archive_points canli
+225; 1259 84558 SEQUENCE public match_archive_points_id_seq canli
+4972; 0 0 SEQUENCE OWNED BY public match_archive_points_id_seq canli
+217; 1259 16385 TABLE public matches canli
+224; 1259 16459 TABLE public migration_errors canli
+223; 1259 16458 SEQUENCE public migration_errors_id_seq canli
+4973; 0 0 SEQUENCE OWNED BY public migration_errors_id_seq canli
+218; 1259 16397 TABLE public odds_snapshots canli
+222; 1259 16446 TABLE public polls canli
+221; 1259 16445 SEQUENCE public polls_id_seq canli
+4974; 0 0 SEQUENCE OWNED BY public polls_id_seq canli
+4780; 2604 84562 DEFAULT public match_archive_points id canli
+4778; 2604 16462 DEFAULT public migration_errors id canli
+4776; 2604 16449 DEFAULT public polls id canli
+4959; 0 16426 TABLE DATA public event_versions canli
+4958; 0 16412 TABLE DATA public events canli
+4965; 0 84559 TABLE DATA public match_archive_points canli
+4956; 0 16385 TABLE DATA public matches canli
+4963; 0 16459 TABLE DATA public migration_errors canli
+4957; 0 16397 TABLE DATA public odds_snapshots canli
+4961; 0 16446 TABLE DATA public polls canli
+4975; 0 0 SEQUENCE SET public match_archive_points_id_seq canli
+4976; 0 0 SEQUENCE SET public migration_errors_id_seq canli
+4977; 0 0 SEQUENCE SET public polls_id_seq canli
+4794; 2606 16433 CONSTRAINT public event_versions event_versions_pkey canli
+4791; 2606 16419 CONSTRAINT public events events_pkey canli
+4804; 2606 84568 CONSTRAINT public match_archive_points match_archive_points_pkey canli
+4785; 2606 16395 CONSTRAINT public matches matches_pkey canli
+4801; 2606 16467 CONSTRAINT public migration_errors migration_errors_pkey canli
+4788; 2606 16405 CONSTRAINT public odds_snapshots odds_snapshots_pkey canli
+4797; 2606 16456 CONSTRAINT public polls polls_import_key_key canli
+4799; 2606 16454 CONSTRAINT public polls polls_pkey canli
+4792; 1259 16444 INDEX public event_versions_event_time canli
+4789; 1259 16425 INDEX public events_match_time canli
+4802; 1259 84574 INDEX public match_archive_points_match_time canli
+4805; 1259 84575 INDEX public match_archive_points_time canli
+4783; 1259 16396 INDEX public matches_bri_unique canli
+4786; 1259 16411 INDEX public odds_snapshots_match_time canli
+4795; 1259 16457 INDEX public polls_completed_at canli
+4808; 2606 16434 FK CONSTRAINT public event_versions event_versions_event_id_fkey canli
+4809; 2606 16439 FK CONSTRAINT public event_versions event_versions_match_id_fkey canli
+4807; 2606 16420 FK CONSTRAINT public events events_match_id_fkey canli
+4810; 2606 84569 FK CONSTRAINT public match_archive_points match_archive_points_match_id_fkey canli
+4806; 2606 16406 FK CONSTRAINT public odds_snapshots odds_snapshots_match_id_fkey canli

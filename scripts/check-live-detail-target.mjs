@@ -1,0 +1,1 @@
+import {pool} from "../src/db/pool.js";try{const r=await pool.query("SELECT id,bri,home,away,status FROM matches WHERE id=$1 OR status='1' ORDER BY id",["3464665"]);console.log(JSON.stringify(r.rows,null,2))}finally{await pool.end()}
